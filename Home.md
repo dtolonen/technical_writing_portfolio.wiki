@@ -24,12 +24,17 @@ Here is some text.
 
 ## Heading 2
 
+Here comes my text. The next one is a set of steps:
+1. Step 1.
+2. Step 2....
 ### This is a long heading to link to!
-
+* 1. 1. 1. 
+1. 
+1. 
 
 Welcome to the technical_writing wiki!
 
-
+> text for a quote 
 
 
 
