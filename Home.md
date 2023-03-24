@@ -9,6 +9,9 @@ Here is some text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+![image](https://github.com/dtolonen/technical_writing/)
+
+[Github home page link](https://github.com)
 
 ## Heading 2
 
