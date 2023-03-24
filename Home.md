@@ -1,4 +1,12 @@
 
+
+# Table of Contents
+1. [Main Title](#heading-1)
+2. [Long subtitle](#this-is-a-long-heading-to-link-to)
+
+
+
+
 # Heading 1
 
 Here is some text. 
@@ -16,7 +24,7 @@ Here is some text.
 
 ## Heading 2
 
-### Heading 3
+### This is a long heading to link to!
 
 
 Welcome to the technical_writing wiki!
