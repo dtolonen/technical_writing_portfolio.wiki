@@ -3,9 +3,11 @@
 
 Here is some text. 
 
-| col 1 | col 2 | col 3 |
- --- | --- | --- 
-| col text 1 | col text 2 | col text 3 |
+| **Information type** | **Description** |
+ --- | ---
+| Concept | Use it to provide conceptual information, answering the question "What is this?" |
+| Task | Use it to provide instructional information, answering the question "How to do this?" |
+| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 
 ## Heading 2
