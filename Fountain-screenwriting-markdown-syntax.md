@@ -1,10 +1,10 @@
 <br><br>
 
-Fountain for Screenwriters 
+## Fountain for Screenwriters 
 > Fountain is a simple markup syntax for writing, editing and sharing screenplays in plain, human-readable text.
 <i>(https://fountain.io)</i>
 
-`[[  double brackets ]]`
+
 
 
 <br><br>
