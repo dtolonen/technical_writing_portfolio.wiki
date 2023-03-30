@@ -12,15 +12,15 @@ Note: the materials alternate between Finnish and English to display linguistic 
 ## Yleistä Plasticine-käsikirjoitustyökalusta
 
 
-### Intro
+### Alkusanat
 
 
 ‘Plasticine’ on käsikirjoitustyökalu ensisijaisesti ideoimiseen sekä treatmentin tai käsikirjoituksen kehittelyyn. Sitä voi käyttää myös varsinaisessa käsikirjoitusvaiheessa ja keskeneräisen käsikirjoituksen analyysissa, jos näin haluaa. Plasticine soveltuu samoin sekä yksin- että ryhmätyöskentelyyn, ja tulevaisuudessa mobiilityöskentelyyn, käyttämällä ilmaista verkkopalvelua kuten Dropboxia.
-<br>
+<br><br>
 Plasticinen tärkein ydin on nimensä mukaisesti tarjota ‘muovailtava rakenne’: “Minulla on idea käsistä varten. Haluan tutkiskella, käsitellä ja kehitellä sitä eri näkökulmista joustavalla tavalla yhden projektin (tiedoston) sisällä.” Vasta tämän jälkeen on mielekästä mainita, että Plasticine esittelee myös tunnetuimmat käsikirjoitusteoriat - jos ei näitä tunne - jos tarvitsee esimerkiksi teoreettista tukea, inspiraatiota tai virtuaalisen sparraajan. Näitä teoreettista ‘neuvoja’ ei siis tarvitse noudattaa - itse asiassa, kannustan kaikkia Plasticinen käyttäjiä, joille osa näistä teorioista on tuttuja, tutustumaan uusiin lähestymistapoihin, jotka tuntuvat vierailta, ja muokkaamaan niistä vapaasti itselleen hyödyllisiä työkaluja. Jos teoriat eivät kiinnosta, nämä saa helposti pois näytöltä.
-<br>
+<br><br>
 Suurin osa käsikirjoitussovelluksista, jotka ovat usein kalliita, tarjoaa työkaluja vain varsinaiseen käsikirjoittamiseen ja loput, jotka tarjoavat kehittelytyökaluja, ovat usein sidotut yksittäisen ‘käsikirjoitusgurun’ oppeihin sekä suljettuihin tiedostomuotoihin. Toisin sanoen: oppi on aika suppeaa ja projektitiedostoja ei voi jakaa muille kuin tietyn, kalliin sovelluksen omistaville. 
-<br>
+<br><br>
 
 
 
