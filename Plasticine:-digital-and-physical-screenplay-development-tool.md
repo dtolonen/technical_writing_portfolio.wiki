@@ -9,7 +9,7 @@ Note: the materials alternate between Finnish and English to display linguistic 
 <br><br><br><br>
 
 
-## Yleistä Plasticine-käsikirjoitustyökalusta
+## Teoriaa: Yleistä Plasticine-käsikirjoitustyökalusta
 
 
 ### 1. Alkusanat
