@@ -7,7 +7,7 @@ Fountain for Screenwriters
 
 ### How to create notes
 <br>
-Create a note by surrounding text with \[[double brackets]]. Notes can be used separately, in between lines, or within a line. 
+Create a note by surrounding text with %[[double brackets%]]. Notes can be used separately, in between lines, or within a line. 
 <br>
 This is a line of dialogue with [[wait, is this kind of shallow?]] a subtle message. 
 <br><br>
