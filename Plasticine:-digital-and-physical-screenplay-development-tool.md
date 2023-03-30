@@ -3,9 +3,9 @@ Note: the materials alternate between Finnish and English to display linguistic 
 
 
 
-## Video: johdanto Plasticinen ympäristöön Scrivenerin sisällä
+### Video: johdanto Plasticineen Scrivener-ympäristössä
 
-Napauta kuvaa katsellaksesi johdanto Plasticineen Scrivenerin sisällä.
+Napauta kuvaa katsellaksesi video.
 
 <div align="left">
       <a href="http://dmitrytolonen.com/new_site/files/plasticine_digital.mp4">
@@ -16,5 +16,5 @@ Napauta kuvaa katsellaksesi johdanto Plasticineen Scrivenerin sisällä.
 
 
 <br><br>
-## Another title
+### Another title
 
