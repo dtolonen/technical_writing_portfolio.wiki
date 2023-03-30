@@ -6,7 +6,7 @@ Fountain for Screenwriters
 `[[  double brackets ]]`
 
 
-
+<br><br>
 
 ### How to create notes
 <br>
