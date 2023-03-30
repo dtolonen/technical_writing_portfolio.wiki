@@ -5,7 +5,7 @@
 # Contents
 <i>Note: These materials alternate between Finnish and English to display linguistic skills. </i>
 <br><br>
-1. [Video: Johdanto Plasticineen Scrivener-ympäristössä (digiversio)](#johdanto-plasticineen-scrivener-ympäristössä-digiversio)
+1. [Video: Johdanto Plasticineen Scrivener-ympäristössä (digiversio)](#1-video-johdanto-plasticineen-scrivener-ympäristössä-digiversio)
 2. [Introduction to Plasticine (notebook version)](#introduction-to-plasticine-notebook-version)
 3. [Teoriaa: Yleistä Plasticine-käsikirjoitustyökalusta](#yleist%C3%A4-plasticine-k%C3%A4sikirjoitusty%C3%B6kalusta)
 <br><br><br><br>
