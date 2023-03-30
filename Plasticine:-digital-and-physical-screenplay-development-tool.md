@@ -61,20 +61,34 @@ Näillä kilpailevilla, päähenkilö- ja juonikeskeisillä teorioilla on enemm�
 <br><br>
 
 Alla näemme esimerkkejä näytöksiin, jaksoihin, käännekohtiin sekä mytologisiin rakenteisiin perustuvia teorioita - ja niiden yhtymäkohtia, joita Plasticine hyödyntää:
+
 <br><br>
-
-
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/screenwritign_gurus.png)
+<br><br>
 
 Kuten mainittu, eri teorioihin pohjautuvat sovellukset ovat kalliita (usein satoja Euroja, vrt. Scrivener 30-40 Euroa) ja lukitsee käsikirjoittajan yhteen teoriaan sekä usein tiettyyn tiedostomuotoon (Final Draft, jne.). Jopa ilmainen Celtx-sovellus, joka on käsikirjoitus- ja tuotantotyökalu, käyttää suljettua Celtx-tiedostoa. Joissakin tapauksissa (kuten alla), aivan käytännöllisen kirjan kirjoittaneen henkilön teoriaan perustuva sovellus, kuten Jeffrey Schechterin leikittelevästi nimettyyn ‘My story can beat up your story’ - kirjaan perustuva Contour-sovellus, tarjoaa käyttäjälleen vähemmän kuin itse kirja. Plasticine pyrkii vähentämään tätä hajanaisuutta:
+
+<br><br>
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/other_screenwriting_theory_apps.png)
 <br><br>
 
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/screenwritign_gurus.png)
 
 
+
+<br><br>
 ### 4. Plasticinen mahdollisia tulevaisuudennäkymiä
-asdf
+- v1-version eriyttäminen Scrivener-ympäristöstä, ensin eri tiedostomuodoiksi (koko asiakirjan kirjoittaminen sovelluksille kuten MS Word, Apple Pages, Wiki-, HTML-, Fountain- tai Index Card-muotoon (esim. iOS mobiilisovelluksille UX Writer, Writing Kit ja Index card) ja mahdollisesti Mac OSX/iOS mobiilisovellukseksi tai kirja/kurssimuotoon sopivaksi materiaaliksi.
+- Uudet Fountain (käsikirjoitus-syntaksi) ja Multimarkdown-tiedostot ovat mielenkiintoisia, etenkin mobiileja, yhteistyötä ja arkistointia varten, sillä ne ovat vain Plain Text-tiedostoja, joihin voi sisältyä muistiinpanoja sekä muotoilua (kursiivit jne.) ja näin ollen muotoilu ei tuhoudu siirryttäessä tietokoneelta mobiiliin jne. Teksti voidaan avata vuosien kuluttua, kun tietyn sovelluksen tuki on saattanut lakata.
+- tekstin kääntäminen suomen kielelle (Plasticine-kehittely tapahtuu englanniksi, jotta voitaisiin maksimoida ensisijainen yleisö Scrivener-käyttäjien ja käsikirjoittajien joukosta).
+- Plasticinen muokkaaminen dokumenttielokuvalle sekä mediataiteelle/kokeilevalle elokuvalle sopivaksi (ääni- ja kuvasarake, kuvien liittäminen, kuvakäsikirjoituksilla eteneminen jne.) että myös televisiokäyttöön (‘series bible’ eli koko kauden ‘kaari’ ja episodien käsikirjoitukset hallittuna yhdessä asiakirjassa).
+
+
+
+
+
+<br><br>
 ### 5. Plasticine Notebook
-asdf
+Joskus on kiva olla poissa koneen ääreltä. Plasticinesta kehitellään myös fyysinen vihkoversio, joka muistuttaa Moleskine-vihkojen haitarimalleja. Tämä taitettu paperiarkki pitää sisällään prosessin ytimen (ymmärrettävästi rajatummassa tilassa) ja digiversion tavoin pyrkii mahdollistamaan kirjoittajan omaa ajattelua/organisointia esiteltyjen teorioiden ja rakenteiden sijaan. Keskeiset käännekohdat ja muut ‘ohjeet’ pyritään painamaan vaalean harmaalla, jotta ne olisivat mahdollisimman huomaamattomia ja niiden päälle voisi kirjoittaa omat tekstinsä. Esimerkiksi sekvenssiteorian mukaisten ‘Jungilaisten’ otsikoiden päälle tulee kirjoittaa oma kyseistä jaksoa kuvaava väliotsikko. Tulevaisuudessa, vihkoversion sijasta voisi halutessaan käyttää mobiiliversiota, jonka voisi synkronoida kotikoneen projektin kanssa. Tästä asiakirjasta löydätte englanninkielisen kuvauksen Plasticinesta sekä kuvia fyysisen vihkoversion luonnoksista.
 
 
 <br><br>
