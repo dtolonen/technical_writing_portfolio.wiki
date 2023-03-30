@@ -14,7 +14,7 @@ Note: the materials alternate between Finnish and English to display linguistic 
 
 ## Johdanto Plasticineen Scrivener-ympäristössä (digiversio)
 
-Plasticine on AVEKin tukema projekti ja käsikirjoitustyökalu, josta tulikin kirja. Lisätietoja: www.dmitrytolonen.com/writing.html. Napauta kuvaa katsellaksesi video.
+Plasticine on AVEKin tukema projekti ja käsikirjoitustyökalu, josta tulikin kirja. Lisätietoja osoitteessa: www.dmitrytolonen.com/writing.html.  Napauta kuvaa katsellaksesi video.
 <br><br>
 
 <div align="left">
