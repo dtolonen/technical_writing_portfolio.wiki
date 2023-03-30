@@ -15,12 +15,21 @@ Create a note by surrounding text with `[[double brackets]]`. Notes can stand on
 
 <br>
 
-Example: This is a line of dialogue with `[[wait, maybe this kind of shallow?]]` a subtle message. 
+Example: This is a line of dialogue with `[[Oh, wait, maybe this kind of shallow?]]` a subtle message. 
 
 <br><br>
 
 ### How to write dual dialogue  
 <br>
+Write dual dialogue by inserting a caret `^` directly after the second character element.
+
+Example: 
+
+LEIA
+I love you!
+
+HAN ^
+I know.
 
 <br><br>
 
