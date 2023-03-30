@@ -5,11 +5,19 @@ Fountain for Screenwriters
 
 `code`
 
-## How to create notes
+### How to create notes
+<br>
+Create a note by surrounding text with [[double brackets]]. Notes can be used separately, in between lines, or within a line. 
+<br>
+This is a line of dialogue with `[[wait, is this kind of shallow?]]` a subtle message. 
 <br><br>
 
-## How to write dual dialogue  
+### How to write dual dialogue  
+<br>
+
 <br><br>
 
-## How to create synopses
+### How to create synopses
+<br>
+
 <br><br>
