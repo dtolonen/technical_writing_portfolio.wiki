@@ -34,12 +34,10 @@ Plasticine is an AVEK funded project and screenplay development tool which becam
 
 <br>
 
-![image](https://github.com/dtolonen/technical_writing_portfolio/raw/master/vihko_1.png)
-
-
-<br><br>
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_1.png)
-<br><br>
+
+
+
 
 <br>
 
@@ -52,7 +50,7 @@ A short theory booklet is included to explain how the theories fit into one and 
 ### Cover pages and First fold
 
 <br>
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_2.PNG)
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_2.png)
 <br>
 
 Step 1 (front cover page)
@@ -76,7 +74,7 @@ Step 3<br>
 ### Second fold
 
 <br>
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_3.PNG)
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_3.png)
 <br>
 
 Step 4 (two left sections, rotated clockwise)<br>
@@ -97,7 +95,7 @@ major events for supporting characters (also: minor notes about backstory, if re
 ### Third fold
 
 <br>
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_4.PNG)
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_4.png)
 <br>
 
 Step 6 (with booklet fully opened and spread out, read horisontally)<br><br>
