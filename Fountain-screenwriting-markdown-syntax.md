@@ -11,7 +11,7 @@ Fountain for Screenwriters
 ### How to create notes
 <br>
 
-Create a note by surrounding text with `[[  double brackets ]]`. Notes can be used separately, in between lines, or within a line.
+Create a note by surrounding text with `[[  double brackets ]]`. Notes can stand on their own, in between lines, or in the middle of a single line. Carriage returns work, but two spaces must be placed on an empty line to connect the surrounding lines into one note. To hide comments, use the `/*Boneyard syntax*/`.
 
 <br>
 
