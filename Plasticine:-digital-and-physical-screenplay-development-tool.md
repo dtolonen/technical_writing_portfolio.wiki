@@ -63,6 +63,12 @@ Näillä kilpailevilla, päähenkilö- ja juonikeskeisillä teorioilla on enemm�
 Alla näemme esimerkkejä näytöksiin, jaksoihin, käännekohtiin sekä mytologisiin rakenteisiin perustuvia teorioita - ja niiden yhtymäkohtia, joita Plasticine hyödyntää:
 <br><br>
 
+
+
+Kuten mainittu, eri teorioihin pohjautuvat sovellukset ovat kalliita (usein satoja Euroja, vrt. Scrivener 30-40 Euroa) ja lukitsee käsikirjoittajan yhteen teoriaan sekä usein tiettyyn tiedostomuotoon (Final Draft, jne.). Jopa ilmainen Celtx-sovellus, joka on käsikirjoitus- ja tuotantotyökalu, käyttää suljettua Celtx-tiedostoa. Joissakin tapauksissa (kuten alla), aivan käytännöllisen kirjan kirjoittaneen henkilön teoriaan perustuva sovellus, kuten Jeffrey Schechterin leikittelevästi nimettyyn ‘My story can beat up your story’ - kirjaan perustuva Contour-sovellus, tarjoaa käyttäjälleen vähemmän kuin itse kirja. Plasticine pyrkii vähentämään tätä hajanaisuutta:
+<br><br>
+
+
 ### 4. Plasticinen mahdollisia tulevaisuudennäkymiä
 asdf
 ### 5. Plasticine Notebook
