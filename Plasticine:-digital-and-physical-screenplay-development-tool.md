@@ -51,10 +51,6 @@ A short theory booklet is included to explain how the theories fit into one and 
 
 <br>
 
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_1.png)
-https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_2.png
-https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_2.png
-
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_2.png)
 <br><br>
