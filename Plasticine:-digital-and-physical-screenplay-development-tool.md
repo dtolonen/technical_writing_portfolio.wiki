@@ -1,4 +1,4 @@
-Note: the materials alternate between Finnish and English to display linguistic skills. 
+Note: These materials alternate between Finnish and English to display linguistic skills. 
 <br><br>
 
 
