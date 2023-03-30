@@ -6,7 +6,7 @@ Note: the materials alternate between Finnish and English to display linguistic 
 1. [Yleistä Plasticine-käsikirjoitustyökalusta](#heading-1)
 2. [Johdanto Plasticineen Scrivener-ympäristössä (digiversio)](#this-is-a-long-heading-to-link-to)
 3. [Introduction to Plasticine (notebook version)](#sadf)
-
+<br><br>
 
 
 ## Yleistä Plasticine-käsikirjoitustyökalusta
