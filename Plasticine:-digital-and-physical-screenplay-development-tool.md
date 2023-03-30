@@ -34,7 +34,7 @@ Suurin osa käsikirjoitussovelluksista, jotka ovat usein kalliita, tarjoaa työk
 <br><br>
 
 Mainittakoon vielä, että on tärkeää, ettei näitä tukimateriaaleja seurata orjallisesti ja että näistä oppimalla ja näitä hyödyntämällä sekä taivuttamalla voisi luoda kirjoittajalle itselleen uusia kerronnan muotoja. Plasticine ei myöskään edusta mitään uutta teoriaa. Se tarjoaa kontekstin eri tavalla kirjoittamista oppineille nähdä ja jäsentää kirjoitustyötään eri näkökulmista Teoria-osuuden sisällyttämisen ideana on ollut näyttää kuinka samanlaisia monet valtavirran käsikirjoitusteorioista ovat, ja kuinka niiden yhtymäkohtien ymmärtämisellä voi välttää yksittäisten ‘käsikirjoitusgurujen’ muodikasta seuraamista tai vastaavasti heidän suureleistä kritisoimista - ja keskittyä kirjoittamiseen ja omaan materiaaliinsa. Teoriat itse eivät tuhoa luovuutta, vaan niiden sokea noudattaminen.
-
+<br><br>
 
 
 ### 3. Käsikirjoittamisen rakenneajattelun pääsuuntauksia, hyvin yleistettyinä
@@ -67,6 +67,8 @@ Alla näemme esimerkkejä näytöksiin, jaksoihin, käännekohtiin sekä mytolog
 
 Kuten mainittu, eri teorioihin pohjautuvat sovellukset ovat kalliita (usein satoja Euroja, vrt. Scrivener 30-40 Euroa) ja lukitsee käsikirjoittajan yhteen teoriaan sekä usein tiettyyn tiedostomuotoon (Final Draft, jne.). Jopa ilmainen Celtx-sovellus, joka on käsikirjoitus- ja tuotantotyökalu, käyttää suljettua Celtx-tiedostoa. Joissakin tapauksissa (kuten alla), aivan käytännöllisen kirjan kirjoittaneen henkilön teoriaan perustuva sovellus, kuten Jeffrey Schechterin leikittelevästi nimettyyn ‘My story can beat up your story’ - kirjaan perustuva Contour-sovellus, tarjoaa käyttäjälleen vähemmän kuin itse kirja. Plasticine pyrkii vähentämään tätä hajanaisuutta:
 <br><br>
+
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/screenwritign_gurus.png)
 
 
 ### 4. Plasticinen mahdollisia tulevaisuudennäkymiä
