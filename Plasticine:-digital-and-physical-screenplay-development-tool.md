@@ -30,7 +30,84 @@ Plasticine on AVEKin tukema projekti ja käsikirjoitustyökalu, josta tulikin ki
 Plasticine is an AVEK funded project and screenplay development tool which became a book. For more details, please see www.dmitrytolonen.com/writing.html
 <br><br>
 
-sdfgsdfg
+### Plasticine
+
+<br>
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_1.PNG)
+<br>
+
+Plasticine (working title) is a screenplay outlining approach and tool that allows you to create short , thought-out versions of your story and re-use this material in later steps of development. It comes in digital, hyperlinked and notebook origami flavours. It also combines and unites the best of the current major screenplay outlining theory for you to test your work against. Shown here is the notebook version. Each notebook contains 20 folded project templates.
+<br>
+A short theory booklet is included to explain how the theories fit into one and other but, naturally, reading all the major works critically is necessary. It isn't an academic exercise in comparative theory, but a practical writing tool. As its name suggests, Plasticine offers a loose structure that you can, and should, re-model.
+
+<br><br>
+
+### Cover pages and First fold
+
+<br>
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_2.PNG)
+<br>
+
+Step 1 (front cover page)
+<br>
+- title
+- Temporary one-line 'marketable', idiot-proof pitch
+- One paragraph synopsis representing the four parts in a three act structure
+<br><br>
+
+Step 2 (back cover)<br>
+- (10-15) major beat/point outline broken down into paragraphs representing the four parts in a three act structure
+<br><br>
+
+Step 3<br>
+- main character design before story ('going backwards'): mirrored backstory, biographies and major events for protagonist and antagonist, to motivate story and plot events during story. Broken down by age, as appropriate: old age, adulthood, early adulthood, adolescence, childhood.
+
+
+
+<br><br>
+
+### Second fold
+
+<br>
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_3.PNG)
+<br>
+
+Step 4 (two left sections, rotated clockwise)<br>
+- main character design during story ('going forwards'): mirrored biographies and major events for protagonist and antagonist, to motivate story and plot events during story. Broken down into the four parts of a three act structure.
+<br><br>
+
+
+Step 5 (two right sections, rotated clockwise)<br>
+- supporting character design during story ('going forwards'): mirrored biographies and
+major events for supporting characters (also: minor notes about backstory, if relevant). Each major supporting character, hopefully, has some kind function which furthers the main characters' debate embodying the film's major theme. Broken down into the four parts of a three act structure
+<br><br>
+
+
+
+
+<br><br>
+
+### Third fold
+
+<br>
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_4.PNG)
+<br>
+
+Step 6 (with booklet fully opened and spread out, read horisontally)<br><br>
+
+A (36-60 beat/point) beat sheet, broken down into:<br>
+- one vertical 'page' representing each of the four parts in a three act structure
+- eight+ scene sequences for documentarists, experimental film makers and writers using the 1920s 'USC' mini-movie method.
+- 36-60 beat beat sheet/outline, incorporating the major beat/plot points favoured by teachers like Vogler, Hague, Schechter, Truby and Snyder.
+
+
+<br><br>
+
+
+
+
+
+
 <br><br>
 
 
