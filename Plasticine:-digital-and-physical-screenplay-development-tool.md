@@ -1,6 +1,8 @@
-Note: the materials alternate between Finnish and English to display linguistic skills. Plasticine was an AVEK funded project and screenplay development tool which became a book. For more details, please see www.dmitrytolonen.com/writing.html
+Note: the materials alternate between Finnish and English to display linguistic skills. 
 <br><br>
 
+# Plasticine is an AVEK funded project and screenplay development tool which became a book. For more details, please see www.dmitrytolonen.com/writing.html
+<br><br>
 
 # Sisällys
 1. [Yleistä Plasticine-käsikirjoitustyökalusta](#yleist%C3%A4-plasticine-k%C3%A4sikirjoitusty%C3%B6kalusta)
