@@ -12,7 +12,7 @@ Note: the materials alternate between Finnish and English to display linguistic 
 ## Yleistä Plasticine-käsikirjoitustyökalusta
 
 
-### Alkusanat
+### 1. Alkusanat
 
 
 ‘Plasticine’ on käsikirjoitustyökalu ensisijaisesti ideoimiseen sekä treatmentin tai käsikirjoituksen kehittelyyn. Sitä voi käyttää myös varsinaisessa käsikirjoitusvaiheessa ja keskeneräisen käsikirjoituksen analyysissa, jos näin haluaa. Plasticine soveltuu samoin sekä yksin- että ryhmätyöskentelyyn, ja tulevaisuudessa mobiilityöskentelyyn, käyttämällä ilmaista verkkopalvelua kuten Dropboxia.
@@ -24,23 +24,48 @@ Suurin osa käsikirjoitussovelluksista, jotka ovat usein kalliita, tarjoaa työk
 
 
 
-### Pyrin, aluksi, esittelemään toimivan käsikirjoituksen kehittelytyökalun
+### 2. Pyrin, aluksi, esittelemään toimivan käsikirjoituksen kehittelytyökalun
 
 - joka demomuodossaan toimii vielä Scrivener-ympäristön sisällä (mutta: Scrivener-tiedosto on itse asiassa vain kansio, jossa on kokoelma yleisiä RTF, TXT tekstejä)
 - joka on edullisempi ja joustavampi kuin markkinoilla olevat sovellukset (parityöskentely, kommentoiminen, verkkotyöskentely, tiedostomuodon avoimuus, tekstin rakenteellinen käsittely).
 - jolla voi muokata käsikirjoitusta ideanpoikasesta outlineen, treatmentiin tai jopa ensimmäiseen käsikirjoitusversioon käyttämällä Scrivenerin hyperteksti-linkkejä. Linkit ja outline-vaihe auttavat myös ehkäisemään liiallista kirjoittamista, jos käsikirjoituksen lähtöasetelmat näyttävät olevan laihat - parempi laittaa projekti hetkeksi sivuun ja ajatella uutta käsisideaa, kuin pakottaa sivukaupalla jäykkää tekstiä.
 - jonka kirjoitusympäristö vuorottelee vapaan, luovan kirjoitustilan sekä analyyttisen, rakenteellisen kirjoitustilan kanssa.
 - joka tarjoaa teoriatukea etenkin uusille käsikirjoittajille tekstin rakenteellisessa, kerronnallisessa ja temaattisessa hahmottelussa.
+<br><br>
+
+Mainittakoon vielä, että on tärkeää, ettei näitä tukimateriaaleja seurata orjallisesti ja että näistä oppimalla ja näitä hyödyntämällä sekä taivuttamalla voisi luoda kirjoittajalle itselleen uusia kerronnan muotoja. Plasticine ei myöskään edusta mitään uutta teoriaa. Se tarjoaa kontekstin eri tavalla kirjoittamista oppineille nähdä ja jäsentää kirjoitustyötään eri näkökulmista Teoria-osuuden sisällyttämisen ideana on ollut näyttää kuinka samanlaisia monet valtavirran käsikirjoitusteorioista ovat, ja kuinka niiden yhtymäkohtien ymmärtämisellä voi välttää yksittäisten ‘käsikirjoitusgurujen’ muodikasta seuraamista tai vastaavasti heidän suureleistä kritisoimista - ja keskittyä kirjoittamiseen ja omaan materiaaliinsa. Teoriat itse eivät tuhoa luovuutta, vaan niiden sokea noudattaminen.
 
 
 
+### 3. Käsikirjoittamisen rakenneajattelun pääsuuntauksia, hyvin yleistettyinä
 
-### Käsikirjoittamisen rakenneajattelun pääsuuntauksia, hyvin yleistettyinä
+- “Käsikirjoittaminen on taidetta, jota ei voi opettaa. Sitä joko on tai ei ole lahjakas. Kaikki teoria ja opetus on turhaa”.
+- Aristoteelinen traditio, alku, keskikohta ja loppu. Ajan, paikan ja toiminnan yhtenäisyys ja kohtausten välinen looginen yhteys jne.
+- Sekvenssi- eli jaksoteoria joka perustuu osittain kolminäytöksiseen malliin ja osittain 1900- luvun alkupuoliskon teknisiin syihin (filmikela piti vaihtaa usein, joten kerronta piti monesti rakentaa tämän ympärille). Moderneista teoreetikoista Michael Haugen ‘kuuden vaiheen teoria’ on osittain lähellä jaksoteoriaa, vaikkakin kerronnallisesti paremmin perusteltuna (sankarin/päähenkilön ‘ulkoinen matka’ eli juoni on sidottu tämän ’sisäiseen (psykologiseen ja myyttiseen) matkaan’.
+- Syd Fieldin klassinen kolmen näytöksen malli 1970-luvulta, joka perustuu paljolti Aristoteliaaniseen teoriaan.
+- Carl Jungin ja Joseph Campbellin kaltaisiin mytologisiin ajatuksiin perustuvat teoriat kuten Christopher Voglerin ‘The Writer’s Journey’.
+- Outline ja Beat Sheet/Step outline-tyyppiset teoriat, kuten Jeffrey Schechterin ‘Contour’- teoria sekä Blake Snyderin ‘Save the Cat’ teoriat.
+- Dramatican kaltaiset, todella akateemisen oloiset ja kirjoittajalle vaikeat järjestelmät, joita ei tässä käsitellä.
+<br><br>
+
+Jos eri teorioiden vaatimuksia ei oteta liian kirjaimellisesti (“sivulla 27 on pakko tapahtua X...”), niin suurin osa näistä teorioista saadaan Aristoteliaanisen ‘alku, keskikohta, loppu’ ajattelun, eli kolmen näytöksen mallin, alle (toisin ajateltuna: neljä osaa/näytöstä). Sen alle taas sopii kahdeksan kohdan jaksoajattelu.
+<br><br>
+
+Jaksoajattelun myötä voimme laajentaa kolmesta näytöksestä useampaan, jos näin haluaa. Tästä voi olla hyötyä esimerkiksi dokumenttielokuvan alueella, jossa kerronta voi usein edetä ‘vapaammin’ kuin fiktiossa.
+<br><br>
+
+Jaksoajattelun alle sopii käännekohtiin perustuva outline- ja beat sheet ajattelu, joilla vuorostaan pääsemme suunnittelemaan itsellemme varsinaiset kohtaukset.
+<br><br>
+
+Näillä kilpailevilla, päähenkilö- ja juonikeskeisillä teorioilla on enemmän yhteistä kuin eroja, ja tämän ymmärtäminen auttaa välttämään jumiutumista johonkin yhteen teoriaan, ja etenemään kirjoitusprosessissa - vaikka kirjoittaisi vastoin näitä ‘oppeja’. Samalla voidaan välttää useamman tietokone-sovelluksen ostaminen.
+<br><br>
+
+Alla näemme esimerkkejä näytöksiin, jaksoihin, käännekohtiin sekä mytologisiin rakenteisiin perustuvia teorioita - ja niiden yhtymäkohtia, joita Plasticine hyödyntää:
+<br><br>
+
+### 4. Plasticinen mahdollisia tulevaisuudennäkymiä
 asdf
-
-### Plasticinen mahdollisia tulevaisuudennäkymiä
-asdf
-### Plasticine Notebook
+### 5. Plasticine Notebook
 asdf
 
 
