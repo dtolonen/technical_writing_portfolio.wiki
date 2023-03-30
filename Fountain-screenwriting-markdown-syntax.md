@@ -25,10 +25,11 @@ Write dual dialogue by inserting a caret `^` directly after the second character
 
 Example: 
 
-`LEIA
+`LEIA <br>
 I love you!
+<br><br>
 
-HAN ^
+HAN ^<br>
 I know.`
 
 <br><br>
