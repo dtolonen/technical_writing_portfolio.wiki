@@ -34,8 +34,8 @@ Plasticine is an AVEK funded project and screenplay development tool which becam
 
 <br>
 
-![image](https://github.com/dtolonen/technical_writing_portfolio/technical_writing_portfolio/vihko_1.PNG)
-![image](https://github.com/dtolonen/The_Shortcut_Helsinki_Python_for_Data_Analysis/raw/master/theshortcut_catalyst_logos.png)
+![image](https://github.com/dtolonen/technical_writing_portfolio/technical_writing_portfolio/raw/master/vihko_1.PNG)
+
 
 <br>
 
