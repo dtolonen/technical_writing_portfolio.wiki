@@ -16,7 +16,7 @@ Napauta kuvaa katsellaksesi video.
 
 
 <br><br>
-### Introduction to using Plasticine - the notebook 
+### Introduction to using Plasticine (notebook version) 
 
 
 sdfgsdfg
