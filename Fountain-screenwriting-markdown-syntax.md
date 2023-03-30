@@ -1,3 +1,4 @@
+<br><br>
 
 Fountain for Screenwriters 
 > Fountain is a simple markup syntax for writing, editing and sharing screenplays in plain, human-readable text.
@@ -34,7 +35,22 @@ Example:
 
 <br><br>
 
-### How to create synopses
+### How to create sections and synopses
 <br>
+Following the markdown convention of using a hash/pound symbol (#), sections allow you to structure your story into manageable, nested units of story e.g. sequences or acts. By default, they do not print with the script. Use one # symbol for larger units of story, and add more # symbols for smaller units. 
+<br><br>
+
+Synopses use the equals symbol (=) and are non-printing elements that allow you to describe the unit e.g. a scene and can be used anywhere in your screenplay. 
+<br><br>
+
+Example: <br>
+`ACT III<br>`
+<br><br>
+INT. MONGOOSE FARM - DAY
+<br><br>
+`= Derek's mongoose farm, stands tall and pround in the middle of Downtown Atlanta, and attracts a strange following of Mongolian tourists.`
+<br><br>
+*A brisk wind, reminiscent of the Finnish winters in his youth, sweeps over Derek as he stares at his flat bicycle tyre. If only he had some carrots.`
+
 
 <br><br>
