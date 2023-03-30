@@ -5,6 +5,8 @@ Fountain for Screenwriters
 
 `[[  double brackets ]]`
 
+Create a note by surrounding text with `[[  double brackets ]]`. Notes can be used separately, in between lines, or within a line.
+
 
 ### How to create notes
 <br>
