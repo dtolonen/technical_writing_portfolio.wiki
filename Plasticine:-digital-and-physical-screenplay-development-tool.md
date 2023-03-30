@@ -130,7 +130,7 @@ A (36-60 beat/point) beat sheet, broken down into:<br>
 ## 3. Teoriaa: Yleistä Plasticine-käsikirjoitustyökalusta
 
 
-### 1. Alkusanat
+### Alkusanat
 
 
 ‘Plasticine’ on käsikirjoitustyökalu ensisijaisesti ideoimiseen sekä treatmentin tai käsikirjoituksen kehittelyyn. Sitä voi käyttää myös varsinaisessa käsikirjoitusvaiheessa ja keskeneräisen käsikirjoituksen analyysissa, jos näin haluaa. Plasticine soveltuu samoin sekä yksin- että ryhmätyöskentelyyn, ja tulevaisuudessa mobiilityöskentelyyn, käyttämällä ilmaista verkkopalvelua kuten Dropboxia.
@@ -142,7 +142,7 @@ Suurin osa käsikirjoitussovelluksista, jotka ovat usein kalliita, tarjoaa työk
 
 
 
-### 2. Pyrin, aluksi, esittelemään toimivan käsikirjoituksen kehittelytyökalun
+### Pyrin, aluksi, esittelemään toimivan käsikirjoituksen kehittelytyökalun
 
 - joka demomuodossaan toimii vielä Scrivener-ympäristön sisällä (mutta: Scrivener-tiedosto on itse asiassa vain kansio, jossa on kokoelma yleisiä RTF, TXT tekstejä)
 - joka on edullisempi ja joustavampi kuin markkinoilla olevat sovellukset (parityöskentely, kommentoiminen, verkkotyöskentely, tiedostomuodon avoimuus, tekstin rakenteellinen käsittely).
@@ -155,7 +155,7 @@ Mainittakoon vielä, että on tärkeää, ettei näitä tukimateriaaleja seurata
 <br><br>
 
 
-### 3. Käsikirjoittamisen rakenneajattelun pääsuuntauksia, hyvin yleistettyinä
+### Käsikirjoittamisen rakenneajattelun pääsuuntauksia, hyvin yleistettyinä
 
 - “Käsikirjoittaminen on taidetta, jota ei voi opettaa. Sitä joko on tai ei ole lahjakas. Kaikki teoria ja opetus on turhaa”.
 - Aristoteelinen traditio, alku, keskikohta ja loppu. Ajan, paikan ja toiminnan yhtenäisyys ja kohtausten välinen looginen yhteys jne.
@@ -188,7 +188,7 @@ Kuten mainittu, eri teorioihin pohjautuvat sovellukset ovat kalliita (usein sato
 
 
 <br><br>
-### 4. Plasticinen mahdollisia tulevaisuudennäkymiä
+### Plasticinen mahdollisia tulevaisuudennäkymiä
 - v1-version eriyttäminen Scrivener-ympäristöstä, ensin eri tiedostomuodoiksi (koko asiakirjan kirjoittaminen sovelluksille kuten MS Word, Apple Pages, Wiki-, HTML-, Fountain- tai Index Card-muotoon (esim. iOS mobiilisovelluksille UX Writer, Writing Kit ja Index card) ja mahdollisesti Mac OSX/iOS mobiilisovellukseksi tai kirja/kurssimuotoon sopivaksi materiaaliksi.
 - Uudet Fountain (käsikirjoitus-syntaksi) ja Multimarkdown-tiedostot ovat mielenkiintoisia, etenkin mobiileja, yhteistyötä ja arkistointia varten, sillä ne ovat vain Plain Text-tiedostoja, joihin voi sisältyä muistiinpanoja sekä muotoilua (kursiivit jne.) ja näin ollen muotoilu ei tuhoudu siirryttäessä tietokoneelta mobiiliin jne. Teksti voidaan avata vuosien kuluttua, kun tietyn sovelluksen tuki on saattanut lakata.
 - tekstin kääntäminen suomen kielelle (Plasticine-kehittely tapahtuu englanniksi, jotta voitaisiin maksimoida ensisijainen yleisö Scrivener-käyttäjien ja käsikirjoittajien joukosta).
@@ -199,7 +199,7 @@ Kuten mainittu, eri teorioihin pohjautuvat sovellukset ovat kalliita (usein sato
 
 
 <br><br>
-### 5. Plasticine Notebook
+### Plasticine Notebook
 Joskus on kiva olla poissa koneen ääreltä. Plasticinesta kehitellään myös fyysinen vihkoversio, joka muistuttaa Moleskine-vihkojen haitarimalleja. Tämä taitettu paperiarkki pitää sisällään prosessin ytimen (ymmärrettävästi rajatummassa tilassa) ja digiversion tavoin pyrkii mahdollistamaan kirjoittajan omaa ajattelua/organisointia esiteltyjen teorioiden ja rakenteiden sijaan. Keskeiset käännekohdat ja muut ‘ohjeet’ pyritään painamaan vaalean harmaalla, jotta ne olisivat mahdollisimman huomaamattomia ja niiden päälle voisi kirjoittaa omat tekstinsä. Esimerkiksi sekvenssiteorian mukaisten ‘Jungilaisten’ otsikoiden päälle tulee kirjoittaa oma kyseistä jaksoa kuvaava väliotsikko. Tulevaisuudessa, vihkoversion sijasta voisi halutessaan käyttää mobiiliversiota, jonka voisi synkronoida kotikoneen projektin kanssa. Tästä asiakirjasta löydätte englanninkielisen kuvauksen Plasticinesta sekä kuvia fyysisen vihkoversion luonnoksista.
 
 
