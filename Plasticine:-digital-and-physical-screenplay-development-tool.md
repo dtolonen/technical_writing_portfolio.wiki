@@ -76,7 +76,9 @@ Step 3<br>
 ### Second fold
 
 <br>
+
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_3.png)
+
 <br>
 
 Step 4 (two left sections, rotated clockwise)<br>
@@ -97,7 +99,9 @@ major events for supporting characters (also: minor notes about backstory, if re
 ### Third fold
 
 <br>
+
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_4.png)
+
 <br>
 
 Step 6 (with booklet fully opened and spread out, read horisontally)<br><br>
