@@ -21,7 +21,7 @@ Example: This is a line of dialogue with `[[Oh, wait, maybe this kind of shallow
 
 ### How to write dual dialogue  
 <br>
-Write dual dialogue by inserting a caret `^` directly after the second character element.
+Write dual dialogue by inserting a caret ` ^ ` directly after the second character element.
 
 Example: 
 
