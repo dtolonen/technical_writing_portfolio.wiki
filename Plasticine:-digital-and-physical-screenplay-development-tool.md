@@ -10,8 +10,18 @@ Note: the materials alternate between Finnish and English to display linguistic 
 
 
 ## Yleistä Plasticine-käsikirjoitustyökalusta
+asdf
+### Intro
+asd
+### Pyrin, aluksi, esittelemään toimivan käsikirjoituksen kehittelytyökalun
+asdf
+### Käsikirjoittamisen rakenneajattelun pääsuuntauksia, hyvin yleistettyinä
+asdf
 
-
+### Plasticinen mahdollisia tulevaisuudennäkymiä
+asdf
+### Plasticine Notebook
+asdf
 
 
 ### Johdanto Plasticineen Scrivener-ympäristössä (digiversio)
