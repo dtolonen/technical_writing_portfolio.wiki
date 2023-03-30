@@ -3,12 +3,12 @@ Note: the materials alternate between Finnish and English to display linguistic 
 
 
 
-### Video: johdanto Plasticineen Scrivener-ympäristössä
+### Johdanto Plasticineen Scrivener-ympäristössä (digiversio)
 
 Napauta kuvaa katsellaksesi video.
 
 <div align="left">
-      <a href="http://dmitrytolonen.com/new_site/files/plasticine_digital.mp4" target="_blank">
+      <a href="http://dmitrytolonen.com/new_site/files/plasticine_digital.mp4">
          <img src="https://github.com/dtolonen/technical_writing_portfolio/blob/main/plasticine_demo_v1_screengrab.png" style="width:100%;">
       </a>
 </div>
@@ -16,5 +16,7 @@ Napauta kuvaa katsellaksesi video.
 
 
 <br><br>
-### Another title
+### Introduction to using Plasticine - the notebook 
 
+
+sdfgsdfg
