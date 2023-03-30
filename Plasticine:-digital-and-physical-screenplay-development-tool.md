@@ -78,16 +78,10 @@ Mainittakoon vielä, että on tärkeää, ettei näitä tukimateriaaleja seurata
 Jos eri teorioiden vaatimuksia ei oteta liian kirjaimellisesti (“sivulla 27 on pakko tapahtua X...”), niin suurin osa näistä teorioista saadaan Aristoteliaanisen ‘alku, keskikohta, loppu’ ajattelun, eli kolmen näytöksen mallin, alle (toisin ajateltuna: neljä osaa/näytöstä). Sen alle taas sopii kahdeksan kohdan jaksoajattelu.
 <br><br>
 
-Jaksoajattelun myötä voimme laajentaa kolmesta näytöksestä useampaan, jos näin haluaa. Tästä voi olla hyötyä esimerkiksi dokumenttielokuvan alueella, jossa kerronta voi usein edetä ‘vapaammin’ kuin fiktiossa.
+Jaksoajattelun myötä voimme laajentaa kolmesta näytöksestä useampaan, jos näin haluaa. Tästä voi olla hyötyä esimerkiksi dokumenttielokuvan alueella, jossa kerronta voi usein edetä ‘vapaammin’ kuin fiktiossa. Jaksoajattelun alle sopii käännekohtiin perustuva outline- ja beat sheet ajattelu, joilla vuorostaan pääsemme suunnittelemaan itsellemme varsinaiset kohtaukset.
 <br><br>
 
-Jaksoajattelun alle sopii käännekohtiin perustuva outline- ja beat sheet ajattelu, joilla vuorostaan pääsemme suunnittelemaan itsellemme varsinaiset kohtaukset.
-<br><br>
-
-Näillä kilpailevilla, päähenkilö- ja juonikeskeisillä teorioilla on enemmän yhteistä kuin eroja, ja tämän ymmärtäminen auttaa välttämään jumiutumista johonkin yhteen teoriaan, ja etenemään kirjoitusprosessissa - vaikka kirjoittaisi vastoin näitä ‘oppeja’. Samalla voidaan välttää useamman tietokone-sovelluksen ostaminen.
-<br><br>
-
-Alla näemme esimerkkejä näytöksiin, jaksoihin, käännekohtiin sekä mytologisiin rakenteisiin perustuvia teorioita - ja niiden yhtymäkohtia, joita Plasticine hyödyntää:
+Näillä kilpailevilla, päähenkilö- ja juonikeskeisillä teorioilla on enemmän yhteistä kuin eroja, ja tämän ymmärtäminen auttaa välttämään jumiutumista johonkin yhteen teoriaan, ja etenemään kirjoitusprosessissa - vaikka kirjoittaisi vastoin näitä ‘oppeja’. Samalla voidaan välttää useamman tietokone-sovelluksen ostaminen. Alla näemme esimerkkejä näytöksiin, jaksoihin, käännekohtiin sekä mytologisiin rakenteisiin perustuvia teorioita - ja niiden yhtymäkohtia, joita Plasticine hyödyntää:
 
 <br><br>
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/screenwritign_gurus.png)
