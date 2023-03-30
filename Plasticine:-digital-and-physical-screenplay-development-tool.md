@@ -21,7 +21,10 @@ sdfgsdfg
 
 ## Johdanto Plasticineen Scrivener-ympäristössä (digiversio)
 
+Plasticine on AVEKin tukema projekti ja käsikirjoitustyökalu, josta tulikin kirja. Lisätietoja: www.dmitrytolonen.com/writing.html
+<br>
 Napauta kuvaa katsellaksesi video.
+<br><br>
 
 <div align="left">
       <a href="http://dmitrytolonen.com/new_site/files/plasticine_digital.mp4">
