@@ -53,9 +53,9 @@ Example: <br>
 <br><br>
 `INT. MONGOOSE FARM - DAY`
 <br><br>
-`= Derek's mongoose farm, stands tall and pround in the middle of Downtown Atlanta, and attracts a strange following of Mongolian tourists.
-<br><br>
-A brisk wind, reminiscent of the Finnish winters in his youth, sweeps over Derek as he stares at his flat bicycle tyre. If only he had some carrots.`
+`= Derek's mongoose farm, stands tall and pround in the middle of Downtown Atlanta, and attracts a strange following of Mongolian tourists.`
+
+`A brisk wind, reminiscent of the Finnish winters in his youth, sweeps over Derek as he stares at his flat bicycle tyre. If only he had some carrots.`
 
 
 <br><br>
