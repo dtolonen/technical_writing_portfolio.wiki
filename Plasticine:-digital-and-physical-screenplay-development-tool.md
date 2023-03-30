@@ -11,13 +11,6 @@ Note: the materials alternate between Finnish and English to display linguistic 
 
 
 
-## Introduction to Plasticine (notebook version) 
-Plasticine is an AVEK funded project and screenplay development tool which became a book. For more details, please see www.dmitrytolonen.com/writing.html
-<br><br>
-
-sdfgsdfg
-<br><br>
-
 
 ## Johdanto Plasticineen Scrivener-ympäristössä (digiversio)
 
@@ -29,6 +22,15 @@ Plasticine on AVEKin tukema projekti ja käsikirjoitustyökalu, josta tulikin ki
          <img src="https://github.com/dtolonen/technical_writing_portfolio/blob/main/plasticine_demo_v1_screengrab.png" style="width:100%;">
       </a>
 </div>
+<br><br>
+
+
+
+## Introduction to Plasticine (notebook version) 
+Plasticine is an AVEK funded project and screenplay development tool which became a book. For more details, please see www.dmitrytolonen.com/writing.html
+<br><br>
+
+sdfgsdfg
 <br><br>
 
 
