@@ -2,7 +2,7 @@ DELETE:  Explain Fountain syntax
 - Intro or not?
 
 `code`
-Fountain is a simple markup syntax for writing, editing and sharing screenplays in plain, human-readable text.
+> Fountain is a simple markup syntax for writing, editing and sharing screenplays in plain, human-readable text.
 
 
 - creating notes in the script, remember‘How to…’ 
