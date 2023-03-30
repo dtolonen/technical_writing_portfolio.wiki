@@ -12,7 +12,7 @@
 
 
 
-## Video: Johdanto Plasticineen Scrivener-ympäristössä (digiversio)
+## 1. Video: Johdanto Plasticineen Scrivener-ympäristössä (digiversio)
 
 Plasticine on AVEKin tukema projekti ja käsikirjoitustyökalu, josta tulikin kirja. Lisätietoja osoitteessa: www.dmitrytolonen.com/writing.html.  Napauta kuvaa katsellaksesi video. <i>(click on the image to play the video)</i>
 <br><br>
@@ -26,7 +26,7 @@ Plasticine on AVEKin tukema projekti ja käsikirjoitustyökalu, josta tulikin ki
 
 
 
-## Introduction to Plasticine (notebook version) 
+## 2. Introduction to Plasticine (notebook version) 
 Plasticine is an AVEK funded project and screenplay development tool which became a book. For more details, please see www.dmitrytolonen.com/writing.html
 <br><br>
 
@@ -124,7 +124,7 @@ A (36-60 beat/point) beat sheet, broken down into:<br>
 
 
 
-## Teoriaa: Yleistä Plasticine-käsikirjoitustyökalusta
+## 3. Teoriaa: Yleistä Plasticine-käsikirjoitustyökalusta
 
 
 ### 1. Alkusanat
