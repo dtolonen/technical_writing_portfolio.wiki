@@ -33,7 +33,10 @@ Plasticine is an AVEK funded project and screenplay development tool which becam
 ### Plasticine
 
 <br>
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_1.PNG)
+
+![image](https://github.com/dtolonen/technical_writing_portfolio/technical_writing_portfolio/vihko_1.PNG)
+![image](https://github.com/dtolonen/The_Shortcut_Helsinki_Python_for_Data_Analysis/raw/master/theshortcut_catalyst_logos.png)
+
 <br>
 
 Plasticine (working title) is a screenplay outlining approach and tool that allows you to create short , thought-out versions of your story and re-use this material in later steps of development. It comes in digital, hyperlinked and notebook origami flavours. It also combines and unites the best of the current major screenplay outlining theory for you to test your work against. Shown here is the notebook version. Each notebook contains 20 folded project templates.
