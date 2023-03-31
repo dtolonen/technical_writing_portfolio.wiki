@@ -43,7 +43,7 @@ For more on Fountain syntax, see: https://fountain.io/syntax
 
 
 <br><br>
-## Three examples
+## Three practical examples
 
 <br>
 
