@@ -39,7 +39,7 @@ You can also change existing blocks into other kinds of blocks, like into a 'kan
 
 There is a block for embedding images; you type '/image' or '/' and scroll to find the image block option
 
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_1.png)
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/plasticine_demo_v1_screengrab.png)
 
 There's a block for code as I'm trying to take notes on that stuff
 `print("Hello, world!")`
