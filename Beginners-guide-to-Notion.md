@@ -15,5 +15,5 @@ First, here's a video by a guy who uses Notion to learn languages - you don't ne
 
 You can use stuff like a 'toggle' block to open and collapse your notes etc. 
 
-<video src="https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_1.mp4"></video>
+https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_1.mp4
 
