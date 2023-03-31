@@ -78,9 +78,7 @@ Exporting your work: go to the upper right corner and choose from two options in
 
 
 
-Here's a link to Notion's shortcuts, which might prove useful: 
-
-- https://www.notion.so/help/keyboard-shortcuts
+Here's a link to Notion's shortcuts, which might prove useful: https://www.notion.so/help/keyboard-shortcuts
 
 <br>
 
