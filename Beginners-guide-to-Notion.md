@@ -80,7 +80,5 @@ Exporting your work: go to the upper right corner and choose from two options in
 
 Here's a link to Notion's shortcuts, which might prove useful: https://www.notion.so/help/keyboard-shortcuts
 
-<br>
-
 The Notion website is at https://www.notion.so/product and the official tutorial videos are on Youtube https://www.youtube.com/c/Notion/videos 
 
