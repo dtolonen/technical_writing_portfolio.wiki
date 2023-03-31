@@ -12,7 +12,7 @@ Stu and John discovered that they were simultaneously working on similar text-ba
 
 <br><br>
 For more on Fountain syntax, see: https://fountain.io/syntax
-<br><br>
+<br><br><br>
 
 
 
