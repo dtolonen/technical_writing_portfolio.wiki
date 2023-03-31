@@ -86,7 +86,7 @@ Synopses use the equals symbol (=) and are non-printing elements that allow you 
 <br><br>
 
 Example: <br>
-`ACT III`
+`# ACT III`
 <br><br>
 `INT. MONGOOSE FARM - DAY`
 <br><br>
