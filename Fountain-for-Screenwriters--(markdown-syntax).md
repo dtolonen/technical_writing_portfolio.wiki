@@ -24,7 +24,6 @@ For more on Fountain syntax, see: https://fountain.io/syntax
 - Character names are written in FULL CAPS and dialogue directly under them e.g. <br><br>
 
 <p align="center">
-
 `MARK`
 <br>
 `Get on with it, already!`
@@ -38,7 +37,7 @@ For more on Fountain syntax, see: https://fountain.io/syntax
 
 
 
-***
+
 
 <br><br>
 ## Three examples
