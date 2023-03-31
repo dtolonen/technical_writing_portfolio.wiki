@@ -20,3 +20,8 @@ You can use stuff like a 'toggle' block to open and collapse your notes etc.
          <img src="https://img.youtube.com/vi/Ec5tLVeZrFM/0.jpg" style="width:100%;">
       </a>
 </div>
+
+
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_1.mp4)
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_1.mp4)
+
