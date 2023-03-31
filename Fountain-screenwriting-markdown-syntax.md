@@ -1,13 +1,29 @@
 <br><br>
 
 ## Fountain for Screenwriters 
-> Fountain is a simple markup syntax for writing, editing and sharing screenplays in plain, human-readable text.
+> Fountain is a simple markup syntax for writing, editing and sharing screenplays in plain, human-readable text. <br><br>
+
+## Who made Fountain? 
+<br><br>
+Fountain comes from several sources. [John August](http://johnaugust.com/about) and [Nima Yousefi](http://nimayousefi.com/about/) developed [Scrippets](http://fountain.io/scrippets), which used simple markup to embed screenplay-formatted material in websites. [Stu Maschwitz](http://prolost.com/about/) drafted a more extensive spec known as Screenplay Markdown or SPMD, designed for full-length screenplays.
+<br><br>
+Stu and John discovered that they were simultaneously working on similar text-based screenplay formats, and merged them into what you see here. Other contributors to the spec include [Martin Vilcans](http://www.librador.com/about/), [Brett Terpstra](http://brettterpstra.com/about/), [Jonathan Poritsky](http://www.candlerblog.com/), [Kent Tessman](http://www.kenttessman.com/), and [Clinton Torres](http://www.clinttorres.com/).
+<br><br>
 <i>(https://fountain.io)</i>
 
 ### Basic syntax
-<br>
+<br><br>
 
+- Scene headings start with the usual variations of INT, EXT or by forcing a unique heading with a full stop e.g. `.ROBOT VACUUM POV` 
+- Character names are written in FULL CAPS and dialogue directly under them e.g. <br><br>
+´MARK``
+`Get on with it, already!`
+<br><br>
+- Parentheticals are simply in (parenthesis).
+- and transitions end with a `TO:` but you can also make a line a transition with the `>` symbol.
+- Finally, you can combine various emphasis e.g. `_underline_`, `*italics*` and `**bold**`.
 
+For more on Fountain syntax, see: https://fountain.io/syntax
 
 ***
 
