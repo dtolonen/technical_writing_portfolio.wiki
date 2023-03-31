@@ -83,11 +83,11 @@ Following the markdown convention of using a hash/pound symbol (#), sections all
 
 Synopses use the equals symbol (=) and are non-printing elements that allow you to describe the unit e.g. a scene and can be used anywhere in your screenplay. 
 
-<br><br>
+<br>
 
 Example: 
 
-<br><br>
+<br>
 
 `# ACT III`
 <br><br>
