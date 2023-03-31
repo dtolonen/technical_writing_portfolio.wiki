@@ -14,6 +14,16 @@ https://m. youtube.com/watch?v=Ec5tLVeZrFM
 <details>
 <summary markdown="span">Click here for notes and new functions found in this chapter</summary>
 
+~~This was mistaken text~~
+### Solar System Exploration, 1950s – 1960s
+
+- [ ] Mercury
+- [x] Venus
+- [x] Earth (Orbit/Moon)
+- [x] Mars
+- [ ] Jupiter
+
+
 - Basic structure of a sketch e.g. 
 
 ```python
