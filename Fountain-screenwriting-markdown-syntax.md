@@ -14,12 +14,13 @@ Stu and John discovered that they were simultaneously working on similar text-ba
 ### Basic syntax
 <br><br>
 
-- Scene headings start with the usual variations of INT, EXT or by forcing a unique heading with a full stop e.g. `.ROBOT VACUUM POV` 
+- Scene headings start with the usual variations of INT, EXT or by forcing a unique heading with a full stop e.g. <br>
+ `.ROBOT VACUUM POV` 
 - Character names are written in FULL CAPS and dialogue directly under them e.g. <br><br>
-´MARK``
+´MARK` <br>
 `Get on with it, already!`
 <br><br>
-- Parentheticals are simply in (parenthesis).
+- Parentheticals are simply in `(parenthesis)`.
 - and transitions end with a `TO:` but you can also make a line a transition with the `>` symbol.
 - Finally, you can combine various emphasis e.g. `_underline_`, `*italics*` and `**bold**`.
 
