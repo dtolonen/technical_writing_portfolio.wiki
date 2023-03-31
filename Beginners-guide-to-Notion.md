@@ -16,41 +16,43 @@ First, here's a Youtube video by Robin MacPherson, who uses Notion to learn lang
 
  <br>
 You can use stuff like a 'toggle' block to open and collapse your notes etc. Click on this gif to see it in action.
-
+ <br>
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_1.gif)
 
+ <br>
 Notion works as a web interface or app for which you need a free account. There are desktop and mobile apps, so your notes can travel with you like Apple Notes. You can be super simple and have a 'main page' with links to other more specific pages. Or go mad building a kind of complicated dashboard of all the things you check or use daily. You can check out the nerds over here: https://www.reddit.com/r/Notion/
 
  <br> <br>
 There are blocks for all sorts of things: 
 
 <details>
-<summary markdown="span">study notes with toggles </summary>
-... with some text in here...
+<summary markdown="span">study notes with toggles (click here) </summary>
+... to see the text in here...
 
 </details>
 
 - bullet points for your shopping list 
-- embedded websites or maps like the guy above
-- mini spreadsheets (well, nothing too mega).
+- embedded maps or websites as above
+- mini spreadsheets
 <br><br>
 
 You can also change existing blocks into other kinds of blocks, like into a 'kanban board'.  Slide it to the left to see the whole board. Click on the gif for more.
+<br>
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_2.gif)
 
 There is a block for embedding images. Type '/image' or '/' and scroll to find the image block option and there's a block for code as I'm trying to take notes on that stuff
 
-<br><br>
+<br>
 
 `print("Hello, world!")`
 
-<br><br>
+<br>
 
-There are blocks for spreadsheets and timelines, too
+There are blocks for spreadsheets and timelines, too. Click on the gif to see them in action.
 
-<br><br>
+<br>
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_3.gif)
 
@@ -61,7 +63,7 @@ You can create sub pages by typing '/page' and choose to create a new page or li
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_4.gif)
 
 
-In Notion, you have a sidebar with all your pages on the left, which you can auto-hide (moving your mouse to the left makes it pop out). You can also Command-click on a page to open that page as another window. Below, you can see the sidebar.
+In Notion, you have a sidebar with all your pages on the left, which you can auto-hide (moving your mouse to the left makes it pop out). You can also command-click/control-click on a page to open that page as another window. Below, you can see the sidebar.
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_1.png)
 
@@ -79,5 +81,7 @@ Here's a link to Notion's shortcuts, which might prove useful:
 
 - https://www.notion.so/help/keyboard-shortcuts
 
-Their website is https://www.notion.so/product and there are tutorial videos on Youtube https://www.youtube.com/c/Notion/videos 
+<br>
+
+The Notion website is at https://www.notion.so/product and the official tutorial videos are on Youtube https://www.youtube.com/c/Notion/videos 
 
