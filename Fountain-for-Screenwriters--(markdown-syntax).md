@@ -23,9 +23,13 @@ For more on Fountain syntax, see: https://fountain.io/syntax
  `.ROBOT VACUUM POV` 
 - Character names are written in FULL CAPS and dialogue directly under them e.g. <br><br>
 
+<p align="center">
+
 `MARK`
 <br>
 `Get on with it, already!`
+</p>
+
 <br><br>
 - Parentheticals are simply in `(parenthesis)`.
 - and transitions end with a `TO:` but you can also make a line a transition with the `>` symbol.
@@ -36,7 +40,8 @@ For more on Fountain syntax, see: https://fountain.io/syntax
 
 ***
 
-### Three examples
+<br><br>
+## Three examples
 <br><br>
 
 ### 1. How to create notes
@@ -56,7 +61,7 @@ Write dual dialogue by inserting a caret ` ^ ` directly after the second charact
 
 Example: 
 
-<p align="center">
+
 
 `LEIA` <br>
 `I love you!`
@@ -65,7 +70,7 @@ Example:
 `HAN ^`<br>
 `I know.`
 
-</p>
+
 
 <br><br>
 
