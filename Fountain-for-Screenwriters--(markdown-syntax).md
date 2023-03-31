@@ -83,9 +83,13 @@ Following the markdown convention of using a hash/pound symbol (#), sections all
 <br><br>
 
 Synopses use the equals symbol (=) and are non-printing elements that allow you to describe the unit e.g. a scene and can be used anywhere in your screenplay. 
+
 <br><br>
 
-Example: <br>
+Example: 
+
+<br>
+
 `# ACT III`
 <br><br>
 `INT. MONGOOSE FARM - DAY`
