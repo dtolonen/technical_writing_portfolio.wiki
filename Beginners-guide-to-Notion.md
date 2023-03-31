@@ -37,4 +37,31 @@ You can also change existing blocks into other kinds of blocks, like into a 'kan
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_2.gif)
 
+There is a block for embedding images; you type '/image' or '/' and scroll to find the image block option
+
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/vihko_1.png)
+
+There's a block for code as I'm trying to take notes on that stuff
+`print("Hello, world!")`
+
+
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_3.gif)
+
+
+You can create sub pages by typing '/page' and choose to create a new page or link to an existing one. I created a short page with a video I made for you about a second app you might like called Flotato. It kind of creates a mini browser (like Chrome) for any website you need to log into often (for me, Udemy, Domestika etc.). 
+
+Click on the link and watch the video - you'll see what I mean!
+
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_4.gif)
+
+
+Back in the Notion app, you will have a sidebar with all your pages on the left, which you can auto-hide (moving your mouse to the left makes it pop out). you can also Command-click on a page to open that page as another window:
+
+https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_1.png
+
+Here's a link to Notion's shortcuts, which might prove useful: 
+
+- https://www.notion.so/help/keyboard-shortcuts
+
+Their website is https://www.notion.so/product and there are tutorial videos on Youtube https://www.youtube.com/c/Notion/videos 
 
