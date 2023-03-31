@@ -1,6 +1,6 @@
  <br>
 
-[Notion](https://notion.so target="_blank") is like Apple Notes, but a bit handier and quite a bit more versatile. Everything is a 'block' in Notion and you can create a block with the `/`symbol or  by clicking the little `+` symbol you see when hovering over the left of the Notion window. You can modify blocks and move them around. I  think you can also embed all kinds of other services into your page - like Google Drive or Dropbox.
+[Notion](https://notion.so) is like Apple Notes, but a bit handier and quite a bit more versatile. Everything is a 'block' in Notion and you can create a block with the `/`symbol or  by clicking the little `+` symbol you see when hovering over the left of the Notion window. You can modify blocks and move them around. I  think you can also embed all kinds of other services into your page - like Google Drive or Dropbox.
 
 - Notion offers sharable, public pages and private pages. 
 - Some companies use Notion for onboarding and getting new employees up and running. 
