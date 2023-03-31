@@ -22,6 +22,7 @@ Stu and John discovered that they were simultaneously working on similar text-ba
 - Character names are written in FULL CAPS and dialogue directly under them e.g. <br><br>
 
 `MARK`
+<br>
 `Get on with it, already!`
 <br><br>
 - Parentheticals are simply in `(parenthesis)`.
