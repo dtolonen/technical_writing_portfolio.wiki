@@ -5,7 +5,7 @@ Notion is like Apple Notes, but a bit handier because it's quite a bit more vers
 Public and private pages. 
 Some companies use these for getting new employees up and running etc. 
 
-First, here's a video by some guy who uses Notion to learn languages - you don't need to watch it all to get the gist, but it's quite a good intro - and then you can look at the rest of this page as a practical/boring example.
+First, here's a video by a guy who uses Notion to learn languages - you don't need to watch it all to get the gist, but it's quite a good intro - and then you can look at the rest of this page as a practical/boring example.
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Ec5tLVeZrFM">
@@ -13,29 +13,7 @@ First, here's a video by some guy who uses Notion to learn languages - you don't
       </a>
 </div>
 
+You can use stuff like a 'toggle' block to open and collapse your notes etc. 
 
+<video src="https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_1.mp4"></video>
 
-<details>
-<summary markdown="span">Click here for notes and new functions found in this chapter</summary>
-
-~~This was mistaken text~~
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_screenshot.png)
-
-### Solar System Exploration, 1950s – 1960s
-
-- [ ] Mercury
-- [x] Venus
-- [x] Earth (Orbit/Moon)
-- [x] Mars
-- [ ] Jupiter
-
-
-- Basic structure of a sketch e.g. 
-
-```python
-def setup():
-      size(480, 120)
-
-def draw():
-```
-</details>
