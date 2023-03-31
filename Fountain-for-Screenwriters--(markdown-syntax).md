@@ -36,10 +36,10 @@ For more on Fountain syntax, see: https://fountain.io/syntax
 
 ***
 
-
+### Three examples
 <br><br>
 
-### 1. How to create notes
+#### 1. How to create notes
 <br>
 
 Create a note by surrounding text with `[[double brackets]]`. Notes can stand on their own, in between lines, or in the middle of a single line. Carriage returns work, but two spaces must be placed on an empty line to connect the surrounding lines into one note. To hide comments, use the `/*Boneyard syntax*/`.
@@ -50,7 +50,7 @@ Example: This is a line of dialogue with `[[Oh, wait, maybe this kind of shallow
 
 <br><br>
 
-### 2. How to write dual dialogue  
+#### 2. How to write dual dialogue  
 <br>
 Write dual dialogue by inserting a caret ` ^ ` directly after the second character element.
 
@@ -65,7 +65,7 @@ Example:
 
 <br><br>
 
-### 3. How to create sections and synopses
+#### 3. How to create sections and synopses
 <br>
 Following the markdown convention of using a hash/pound symbol (#), sections allow you to structure your story into manageable, nested units of story e.g. sequences or acts. By default, they do not print with the script. Use one # symbol for larger units of story, and add more # symbols for smaller units. 
 <br><br>
