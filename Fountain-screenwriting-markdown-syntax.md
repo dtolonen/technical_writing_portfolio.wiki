@@ -11,11 +11,11 @@ Stu and John discovered that they were simultaneously working on similar text-ba
 
 <br><br>
 
-<i>(https://fountain.io)</i>
+
 <br><br>
 
 ### Basic syntax
-<br><br>
+<br>
 
 - Scene headings start with the usual variations of INT, EXT or by forcing a unique heading with a full stop e.g. <br>
  `.ROBOT VACUUM POV` 
@@ -28,6 +28,7 @@ Stu and John discovered that they were simultaneously working on similar text-ba
 - Parentheticals are simply in `(parenthesis)`.
 - and transitions end with a `TO:` but you can also make a line a transition with the `>` symbol.
 - Finally, you can combine various emphasis e.g. `_underline_`, `*italics*` and `**bold**`.
+<br><br>
 
 For more on Fountain syntax, see: https://fountain.io/syntax
 
