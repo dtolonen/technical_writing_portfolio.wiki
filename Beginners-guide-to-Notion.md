@@ -15,8 +15,8 @@ First, here's a Youtube video by Robin MacPherson, who uses Notion to learn lang
 </div>
 
  <br>
-You can use stuff like a 'toggle' block to open and collapse your notes etc. Click on this gif to see it in action.
- <br>
+You can use stuff like a 'toggle' block to open and collapse your notes etc. Click on this gif to see it in action. 
+<br><br>
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_1.gif)
 
@@ -25,6 +25,7 @@ Notion works as a web interface or app for which you need a free account. There 
 
  <br> <br>
 There are blocks for all sorts of things: 
+<br><br>
 
 <details>
 <summary markdown="span">study notes with toggles (click here) </summary>
