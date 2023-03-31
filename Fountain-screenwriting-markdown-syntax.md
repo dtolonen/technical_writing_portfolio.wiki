@@ -8,7 +8,9 @@
 Fountain comes from several sources. [John August](http://johnaugust.com/about) and [Nima Yousefi](http://nimayousefi.com/about/) developed [Scrippets](http://fountain.io/scrippets), which used simple markup to embed screenplay-formatted material in websites. [Stu Maschwitz](http://prolost.com/about/) drafted a more extensive spec known as Screenplay Markdown or SPMD, designed for full-length screenplays.
 <br><br>
 Stu and John discovered that they were simultaneously working on similar text-based screenplay formats, and merged them into what you see here. Other contributors to the spec include [Martin Vilcans](http://www.librador.com/about/), [Brett Terpstra](http://brettterpstra.com/about/), [Jonathan Poritsky](http://www.candlerblog.com/), [Kent Tessman](http://www.kenttessman.com/), and [Clinton Torres](http://www.clinttorres.com/).
+
 <br><br>
+
 <i>(https://fountain.io)</i>
 
 ### Basic syntax
@@ -17,7 +19,11 @@ Stu and John discovered that they were simultaneously working on similar text-ba
 - Scene headings start with the usual variations of INT, EXT or by forcing a unique heading with a full stop e.g. <br>
  `.ROBOT VACUUM POV` 
 - Character names are written in FULL CAPS and dialogue directly under them e.g. <br><br>
-´MARK` <br>
+
+´MARK`
+
+ <br>
+
 `Get on with it, already!`
 <br><br>
 - Parentheticals are simply in `(parenthesis)`.
