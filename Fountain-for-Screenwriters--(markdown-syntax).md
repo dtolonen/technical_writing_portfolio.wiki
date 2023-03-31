@@ -23,11 +23,11 @@ For more on Fountain syntax, see: https://fountain.io/syntax
  `.ROBOT VACUUM POV` 
 - Character names are written in FULL CAPS and dialogue directly under them e.g. <br><br>
 
-<p align="center">
+`<p align="center">`
 `MARK`
 <br>
 `Get on with it, already!`
-</p>
+`</p>`
 
 <br><br>
 - Parentheticals are simply in `(parenthesis)`.
