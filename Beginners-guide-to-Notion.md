@@ -57,7 +57,21 @@ Click on the link and watch the video - you'll see what I mean!
 
 Back in the Notion app, you will have a sidebar with all your pages on the left, which you can auto-hide (moving your mouse to the left makes it pop out). you can also Command-click on a page to open that page as another window:
 
-https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_1.png
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_1.png)
+
+
+Anyways, see what you think! I've liked it over Apple Notes so far, but I'm still testing. 
+
+Oh, and with any new system into which you'd write a lot of stuff, one thing you might want to know is 'how can I get my stuff out if I don't like it?' In the app, you can go to the upper right corner and choose from two options in the free version: you can export your notes as 'markdown + CSV' (see shortcuts page above) or as a set of HTML pages.
+
+
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_2.png)
+
+
+
+
+
+
 
 Here's a link to Notion's shortcuts, which might prove useful: 
 
