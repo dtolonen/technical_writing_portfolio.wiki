@@ -1,8 +1,9 @@
+<br>
+
+> Fountain is a simple markup syntax for writing, editing and sharing screenplays in plain, human-readable text. 
 <br><br>
 
-## Fountain for Screenwriters 
-> Fountain is a simple markup syntax for writing, editing and sharing screenplays in plain, human-readable text. 
-<br><br><br>
+
 ### Who made Fountain? 
 <br>
 Fountain comes from several sources. John August and Nima Yousefi developed Scrippets, which used simple markup to embed screenplay-formatted material in websites. Stu Maschwitz drafted a more extensive spec known as Screenplay Markdown or SPMD, designed for full-length screenplays.
@@ -10,7 +11,8 @@ Fountain comes from several sources. John August and Nima Yousefi developed Scri
 Stu and John discovered that they were simultaneously working on similar text-based screenplay formats, and merged them into what you see here. Other contributors to the spec include Martin Vilcans, Brett Terpstra, Jonathan Poritsky, Kent Tessman, and Clinton Torres.
 
 <br><br>
-
+For more on Fountain syntax, see: https://fountain.io/syntax
+<br><br>
 
 
 
@@ -30,8 +32,7 @@ Stu and John discovered that they were simultaneously working on similar text-ba
 - Finally, you can combine various emphasis e.g. `_underline_`, `*italics*` and `**bold**`.
 <br><br>
 
-For more on Fountain syntax, see: https://fountain.io/syntax
-<br><br>
+
 
 ***
 
