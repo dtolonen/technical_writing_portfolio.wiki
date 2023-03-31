@@ -22,7 +22,7 @@ You can use stuff like a 'toggle' block to open and collapse your notes etc.
 </div>
 
 
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_1.mp4)
+![image](https://github.com/dtolonen/technical_writing_portfolio/technical_writing/master/notion_1.mp4)
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_1.mp4)
 
