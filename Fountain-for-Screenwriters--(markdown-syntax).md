@@ -32,6 +32,7 @@ For more on Fountain syntax, see: https://fountain.io/syntax
 </p>
 
 <br>
+
 - Parentheticals are simply in `(parenthesis)`.
 - and transitions end with a `TO:` but you can also make a line a transition with the `>` symbol.
 - Finally, you can combine various emphasis e.g. `_underline_`, `*italics*` and `**bold**`.
