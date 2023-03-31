@@ -44,7 +44,7 @@ For more on Fountain syntax, see: https://fountain.io/syntax
 <br><br>
 ## Three examples
 
-
+<br><br>
 ### 1. How to create notes
 <br><br>
 
