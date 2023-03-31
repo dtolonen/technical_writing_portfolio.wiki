@@ -63,7 +63,7 @@ Example: This is a line of dialogue with `[[Oh, wait, maybe this kind of shallow
 Write dual dialogue by inserting a caret ` ^ ` directly after the second character element.
 <br><br>
 Example: 
-
+<br><br>
 
 `LEIA` <br>
 `I love you!`
@@ -87,7 +87,7 @@ Synopses use the equals symbol (=) and are non-printing elements that allow you 
 
 Example: 
 
-<br>
+<br><br>
 
 `# ACT III`
 <br><br>
