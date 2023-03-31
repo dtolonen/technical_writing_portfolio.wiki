@@ -46,7 +46,7 @@ For more on Fountain syntax, see: https://fountain.io/syntax
 
 
 ### 1. How to create notes
-<br>
+<br><br>
 
 Create a note by surrounding text with `[[double brackets]]`. Notes can stand on their own, in between lines, or in the middle of a single line. Carriage returns work, but two spaces must be placed on an empty line to connect the surrounding lines into one note. To hide comments, use the `/*Boneyard syntax*/`.
 
