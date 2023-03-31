@@ -6,7 +6,7 @@ Notion is like Apple Notes, but a bit handier and quite a bit more versatile. Ev
 - Some companies use Notion for onboarding and getting new employees up and running. 
  <br>
 
-First, here's a video by a guy who uses Notion to learn languages - you don't need to watch it all to get the gist, but it's quite a good intro - and then you can look at the rest of this page as a practical/boring example.
+First, here's a Youtube video by Robin MacPherson, who uses Notion to learn languages. You don't need to watch it all to get the gist, but it's quite a good intro. You can then look at the rest of this page as a practical/boring example.
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Ec5tLVeZrFM">
