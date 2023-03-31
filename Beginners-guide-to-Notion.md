@@ -15,6 +15,8 @@ https://m. youtube.com/watch?v=Ec5tLVeZrFM
 <summary markdown="span">Click here for notes and new functions found in this chapter</summary>
 
 ~~This was mistaken text~~
+![image](https://github.com/dtolonen/The_Shortcut_Helsinki_Python_for_Data_Analysis/raw/master/theshortcut_catalyst_logos.png)
+
 ### Solar System Exploration, 1950s – 1960s
 
 - [ ] Mercury
