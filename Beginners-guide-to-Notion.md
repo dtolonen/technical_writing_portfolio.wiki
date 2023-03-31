@@ -7,8 +7,12 @@ Some companies use these for getting new employees up and running etc.
 
 First, here's a video by some guy who uses Notion to learn languages - you don't need to watch it all to get the gist, but it's quite a good intro - and then you can look at the rest of this page as a practical/boring example.
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Ec5tLVeZrFM">
+         <img src="https://img.youtube.com/vi/Ec5tLVeZrFM/0.jpg" style="width:100%;">
+      </a>
+</div>
 
-https://m. youtube.com/watch?v=Ec5tLVeZrFM
 
 
 <details>
