@@ -19,7 +19,7 @@ First, here's a video by some guy who uses Notion to learn languages - you don't
 <summary markdown="span">Click here for notes and new functions found in this chapter</summary>
 
 ~~This was mistaken text~~
-![image](https://github.com/dtolonen/The_Shortcut_Helsinki_Python_for_Data_Analysis/raw/master/theshortcut_catalyst_logos.png)
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_screenshot.png)
 
 ### Solar System Exploration, 1950s – 1960s
 
