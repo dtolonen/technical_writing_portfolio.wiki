@@ -25,13 +25,16 @@ There are blocks for all sorts of things:
 - bullet points for your shopping list 
 
 <details>
-study notes with toggles 
+<summary markdown="span">study notes with toggles </summary>
+some text in here
+
 </details>
 
 - embedded websites or maps like the guy above
 - mini spreadsheets (well, nothing too mega).
 
+You can also change existing blocks into other kinds of blocks, like into a 'kanban board'.  Slide it to the left to see the whole board.
 
-
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/notion_2.gif)
 
 
