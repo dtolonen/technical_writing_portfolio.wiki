@@ -16,7 +16,7 @@ For more on Fountain syntax, see: https://fountain.io/syntax
 
 
 
-### Basic syntax
+## Basic syntax
 <br>
 
 - Scene headings start with the usual variations of INT, EXT or by forcing a unique heading with a full stop e.g. <br>
