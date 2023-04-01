@@ -1,21 +1,30 @@
 <br>
 
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_figma_1.png)
 
 
 
 ### Croco
 <br>
-Description
+Croco is the friendly croquis app and home to curiosity!
 <br><br>
-Description
+Use Croco to collect art reference from websites and social media, using our privacy focused 'Anti-algorithm,' and capture your daily sketches in our digital sketchbook.
 
 <br><br>
-To view the interactive Figma prototype for Croco, visit: [click here](https://www.figma.com/file/s6XZBlOTn6vmTLMOkuyJkd/croco_sketching_app__for_domestika_page?node-id=137%3A20266) (use control-scroll to zoom in)
+To view the interactive Figma prototype for Croco, visit [this page](https://www.figma.com/file/s6XZBlOTn6vmTLMOkuyJkd/croco_sketching_app__for_domestika_page?node-id=137%3A20266) (use control-scroll to zoom in)
 <br><br><br>
 
 
+<br><br>
+## Video walkthrough: setting up and getting to know the interface
+<br><br>
 
-
+<div align="left">
+      <a href="http://dmitrytolonen.com/new_site/files/code/figma_prototype_domestika/figma_walkthrough.mp4">
+         <img src="https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_welcome.png" style="width:100%;">
+      </a>
+</div>
+<br><br>
 
 
 <br><br>
