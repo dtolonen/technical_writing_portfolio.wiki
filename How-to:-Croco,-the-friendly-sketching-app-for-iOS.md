@@ -3,14 +3,14 @@
 
 
 
-### Who made Fountain? 
+### Croco
 <br>
-Fountain comes from several sources. John August and Nima Yousefi developed Scrippets, which used simple markup to embed screenplay-formatted material in websites. Stu Maschwitz drafted a more extensive spec known as Screenplay Markdown or SPMD, designed for full-length screenplays.
+Description
 <br><br>
-Stu and John discovered that they were simultaneously working on similar text-based screenplay formats, and merged them into what you see here. Other contributors to the spec include Martin Vilcans, Brett Terpstra, Jonathan Poritsky, Kent Tessman, and Clinton Torres.
+Description
 
 <br><br>
-For more on Fountain syntax, see: https://fountain.io/syntax
+To view the interactive Figma prototype for Croco, visit: [click here](https://www.figma.com/file/s6XZBlOTn6vmTLMOkuyJkd/croco_sketching_app__for_domestika_page?node-id=137%3A20266) (use control-scroll to zoom in)
 <br><br><br>
 
 
