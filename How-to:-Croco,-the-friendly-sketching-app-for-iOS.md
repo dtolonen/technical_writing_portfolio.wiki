@@ -40,12 +40,12 @@ Click on the video to follow the process of setting up the app.
 ### 1. Adding reference feeds and social media accounts in settings
 <br>
 
-Go to the settings icon on the home screen
-Click on Feeds and Accounts
-Use the toggles to link to connected apps or accounts
+Go to the settings icon on the home screen<br>
+Click on Feeds and Accounts<br>
+Use the toggles to link to connected apps or accounts<br>
 <br>
 
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_add_accounts_all.jpg
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_add_accounts_all.jpg)
 
 
 
@@ -56,10 +56,10 @@ Use the toggles to link to connected apps or accounts
 ### 2. Connecting a stylus in settings
 <br>
 
-Go to the settings icon on the home screen
-Click on styluses and brushes
-Click on Connect styluses
-Select the approriate stylus
+Go to the settings icon on the home screen<br>
+Click on styluses and brushes<br>
+Click on Connect styluses<br>
+Select the approriate stylus<br>
 <br>
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_all.jpg)
@@ -72,9 +72,9 @@ Select the approriate stylus
 ### 3. Adding a new layer
 <br>
 
-Click on the layer icon on the toolshelf
-Click on the `+` symbol to add a new layer
-Name the layer if needed or click on the `x`symbol to delete the layer
+Click on the layer icon on the toolshelf<br>
+Click on the `+` symbol to add a new layer<br>
+Name the layer if needed or click on the `x`symbol to delete the layer<br>
 <br>
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_add_layer_all.jpg)
