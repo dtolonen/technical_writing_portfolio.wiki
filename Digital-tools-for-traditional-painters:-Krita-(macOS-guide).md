@@ -33,14 +33,15 @@ Whenever you stop to think, get into the habit of clicking 'Save' - otherwise, y
 
 ## 3. The Toolbar
 
-At the top of the screen, you will find your toolbar. Here it is, chopped into three parts, left to right.
+At the top of the screen, you will find your toolbar. Here it is, cut into three parts, left to right.
 <br><br>
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita5.png)
 <br><br>
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita6.png)
 <br><br>
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita7.png)
-<br><br>
+
+<br><br><br>
 
 ## 4. The Main Dockers 
 
@@ -108,7 +109,7 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 
 <br><br>
 
-- To zoom in and out, you can use the 'scroll wheel,' which is the middle button on your mouse. To zoom back, so that your drawing fits the screen once more, click the button 'Toggle Zoom Fit to Page' on the toolbar.
+- To zoom in and out, you can use the 'scroll wheel,' which is the middle button on your mouse. To zoom back, so that your drawing fits the screen once more, click the button 'Toggle Zoom Fit to Page' on the toolbar (see above).
 
 <br>
 
@@ -120,12 +121,12 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 
 <br>
 
-- Make use of David Revoy and others' brush sets. These people have tried to make digital work a less technical and more easy going experience. 
+- Make use of [David Revoy](https://www.davidrevoy.com) and others' brush sets. These people have tried to make digital work a less technical and a more easy going experience. 
 
 
 <br>
 
-- Try 'locking the pixels.' Clicking this button will lock the layer, so you can't paint new shapes, but will be able to re-color your existing painting.
+- Try 'locking the pixels.' Clicking this button will lock the layer, so you can't paint new shapes, but will be able to re-color your existing painting. The darker paint on th e'sculpting a horse' image above made use of locked pixels.
 
 <br>
 
