@@ -2,11 +2,11 @@
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_figma_1.png)
 
-
+<br>
 
 ### Croco
 <br>
-Croco is the friendly croquis app and home to curiosity!
+Croco is the friendly croquis app and home to curiosity
 <br><br>
 Use Croco to collect art reference from websites and social media, using our privacy focused 'Anti-algorithm,' and capture your daily sketches in our digital sketchbook.
 
