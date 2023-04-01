@@ -1,4 +1,4 @@
-For Windows users, see this [page](krita.org)
+For Windows users, see the [Windows](krita.org) guide
 <br><br>
 Now that we have finished step 1 and [installed our workspace preferences](https://github.com/dtolonen/technical_writing_portfolio), we can move to step 2 and familiarise ourselves with Krita's interface.
 <br><br>
