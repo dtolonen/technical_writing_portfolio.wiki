@@ -89,9 +89,15 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 
 ## 5. Creative Techniques for the New Kids
 
-- blah
+- Krita saves its work as a file using the `.kra` file suffix. It also saves a 'back up file' in case of emergencies, so be sure not to open that one instead!
+- Don't worry about deleting your work on a layer. You can 'hide' the layer temporarily (using the 'eye icon') and decide later if you want to keep that layer.
+- Painting with the eraser. You can 'sculpt' larger paint strokes by cutting off parts or making other details with the eraser as you would in the real world.  
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita11.png)
+
+<br><br>
+
+- You can also use the selection tools on the top right to 'cut shapes' using the `Shift` and `Alt`keyboard keys and painting into only that selected area. 
 
 <br><br>
 
@@ -99,7 +105,17 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 
 <br><br>
 
+- To zoom in and out, you can use the 'scroll wheel,' which is the middle button on your mouse. To zoom back, so that your drawing fits the screen once more, click the button 'Toggle Zoom Fit to Page' on the toolbar.
+- Once you have already laid colors on your canvas, you can choose from these colors using the 'eye dropper tool,' which looks like this, on the top right. It's useful for more painterly blending of your colors.
+
+<br><br>
+
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita13.png)
+
+<br><br>
+
+- Make use of David Revoy and others' brush sets. These people have tried to make digital work a less technical and more easy going experience. 
+- Try 'locking the pixels.' Clicking this button will lock the layer, so you can't paint new shapes, but will be able to re-color your existing painting.
 
 <br><br>
 
