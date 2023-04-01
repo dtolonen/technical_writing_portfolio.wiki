@@ -1,1 +1,1 @@
-Description
+Now that we have installed our workspace preferences, we can familiarise ourselves with Krita's interface.
