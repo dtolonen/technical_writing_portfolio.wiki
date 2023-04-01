@@ -44,9 +44,6 @@ Pick a color from the outer circle. Then pick the color's brightness and saturat
 
 <br>
 
-Click on the 'drop down' menu to reveal sets of brushes (e.g. 'RGBA' for paints or 'DEEVAD' for David Revoy's brushes)
-
-
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita8.png)
 
 <br><br>
@@ -55,10 +52,8 @@ Click on the 'drop down' menu to reveal sets of brushes (e.g. 'RGBA' for paints 
 
 <br>
 
-- Here, you can create new transparent layers to sketch and paint on. 
-- Use the `+`symbol for a new layer. Reorder layers by dragging them above or below each other. 
-- Temporarily 'hide' a layer with the 'eye icon' on the left of a layer. 
-- The 'padlock' icon temporarily locks a layer, so you can't accidentally alter it. 
+- Click on the 'drop down' menu to reveal sets of brushes (e.g. 'RGBA' for paints or 'DEEVAD' for David Revoy's brushes)
+
 
 <br>
 
@@ -69,6 +64,11 @@ Click on the 'drop down' menu to reveal sets of brushes (e.g. 'RGBA' for paints 
 ### The Layers Palette
 
 <br>
+
+- Here, you can create new transparent layers to sketch and paint on. 
+- Use the `+`symbol for a new layer. Reorder layers by dragging them above or below each other. 
+- Temporarily 'hide' a layer with the 'eye icon' on the left of a layer. 
+- The 'padlock' icon temporarily locks a layer, so you can't accidentally alter it. 
 
 <br>
 
