@@ -1,6 +1,6 @@
 For Windows users, see this [page](krita.org)
 <br><br>
-Now that we have installed our workspace preferences, we can familiarise ourselves with Krita's interface.
+Now that we have [installed our workspace preferences](link to previous section), we can familiarise ourselves with Krita's interface.
 <br><br>
 
 
