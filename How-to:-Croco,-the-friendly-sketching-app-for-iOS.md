@@ -3,9 +3,9 @@
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_figma_1.png)
 
 
-
-### Croco
 <br>
+### Croco
+
 
 > Croco is the friendly croquis app and home to curiosity 
 
