@@ -6,7 +6,7 @@ Now that we have finished step 1 and [installed our workspace preferences](https
 ***
 
 
-## Opening and Closing Krita, Creating and Saving a New Document
+## Opening and Closing Krita
 
 To open Krita, move your mouse to the bottom of the screen and click on the below icon on the dock 
 
@@ -15,6 +15,11 @@ To open Krita, move your mouse to the bottom of the screen and click on the belo
 To quit Krita, it is not enough to click on the red button - you also need to click on 'Quit Krita'
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita2.png)
+
+<br><br>
+
+## Opening and Closing Krita, Creating and Saving a New Document
+
 
 To create a new document, click this icon (the document, not the program, contains your work)
 
