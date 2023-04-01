@@ -41,7 +41,7 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 <br>
 
 - Pick a color from the outer circle. 
-- Then pick the color's brightness and saturation.
+- Then pick the color's brightness and saturation from the inner triangle.
 
 <br>
 
