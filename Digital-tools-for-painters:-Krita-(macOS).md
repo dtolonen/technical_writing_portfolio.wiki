@@ -1,6 +1,6 @@
 For Windows users, see this [page](krita.org)
 <br><br>
-Now that we have [installed our workspace preferences](https://github.com/dtolonen/technical_writing_portfolio), we can familiarise ourselves with Krita's interface.
+Now that we have finished step 1 and [installed our workspace preferences](https://github.com/dtolonen/technical_writing_portfolio), we can move to step 2 and familiarise ourselves with Krita's interface.
 <br><br>
 
 ***
