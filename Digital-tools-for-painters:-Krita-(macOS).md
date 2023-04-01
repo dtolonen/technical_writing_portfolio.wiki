@@ -40,7 +40,8 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 ### The Advanced Color Selector Palette
 <br>
 
-Pick a color from the outer circle. Then pick the color's brightness and saturation.
+- Pick a color from the outer circle. 
+- Then pick the color's brightness and saturation.
 
 <br>
 
