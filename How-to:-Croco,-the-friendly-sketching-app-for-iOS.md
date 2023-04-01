@@ -43,6 +43,8 @@ Click on the video to follow the process of setting up the app.
 Go to the settings icon on the home screen
 Click on Feeds and Accounts
 Use the toggles to link to connected apps or accounts
+<br>
+
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_add_accounts_all.jpg
 
 
@@ -58,6 +60,8 @@ Go to the settings icon on the home screen
 Click on styluses and brushes
 Click on Connect styluses
 Select the approriate stylus
+<br>
+
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_all.jpg)
 
 
@@ -71,6 +75,8 @@ Select the approriate stylus
 Click on the layer icon on the toolshelf
 Click on the `+` symbol to add a new layer
 Name the layer if needed or click on the `x`symbol to delete the layer
+<br>
+
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_add_layer_all.jpg)
 
 
