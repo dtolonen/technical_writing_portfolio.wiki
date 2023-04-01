@@ -4,7 +4,7 @@ Now that we have installed our workspace preferences, we can familiarise ourselv
 <br><br>
 
 
-## Opening and closing Krita, creating and saving a new document
+## Opening and Closing Krita, Creating and Saving a New Document
 
 To open Krita, move your mouse to the bottom of the screen and click on the below icon on the dock 
 
@@ -23,6 +23,9 @@ Whenever you stop to think, get into the habit of clicking 'Save' - otherwise, y
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita4.png)
 
 
+
+## The Toolbar
+
 At the top of the screen, you will find your toolbar. Here it is, chopped into three parts, left to right.
 <br><br>
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita5.png)
@@ -32,5 +35,19 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita7.png)
 <br><br>
 
+## The Palettes
 
+### The Advanced Color Selector Palette
+<br>
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita8.png)
+<br><br>
+### The Brush Presets Palette
+<br>
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita9.png)
 
+<br><br>
+### The Layers Palette
+<br>
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita10.png)
+
+<br><br>
