@@ -41,13 +41,10 @@ Click on the video to follow the process of setting up the app.
 <br>
 
 Go to the settings icon on the home screen
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_feeds_accounts_1.png)
 Click on Feeds and Accounts
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_feeds_accounts_2.png)
-
 Use the toggles to link to connected apps or accounts
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_feeds_accounts_3.png)
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_feeds_accounts_4.png)
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_add_accounts_all.jpg
+
 
 
 
@@ -58,14 +55,11 @@ Use the toggles to link to connected apps or accounts
 <br>
 
 Go to the settings icon on the home screen
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_1.png)
-
 Click on styluses and brushes
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_2.png)
 Click on Connect styluses
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_3.png)
 Select the approriate stylus
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_4.png)
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_all.jpg)
+
 
 
 <br>
@@ -75,11 +69,9 @@ Select the approriate stylus
 <br>
 
 Click on the layer icon on the toolshelf
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_adding_new_layer_2.png)
 Click on the `+` symbol to add a new layer
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_adding_new_layer_3.png)
 Name the layer if needed or click on the `x`symbol to delete the layer
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_adding_new_layer_4.png)
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_add_layer_all.jpg)
 
 
 <br>
