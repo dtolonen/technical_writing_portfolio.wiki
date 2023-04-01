@@ -37,7 +37,23 @@ Click on the video to follow the process of setting up the app.
 
 <br>
 
-### 1. How to create notes
+### 1. Adding reference feeds and social media accounts in settings
+<br>
+
+Create a note by surrounding text with `[[double brackets]]`. Notes can stand on their own, in between lines, or in the middle of a single line. Carriage returns work, but two spaces must be placed on an empty line to connect the surrounding lines into one note. To hide comments, use the `/*Boneyard syntax*/`.
+
+<br>
+
+
+### 2. Connecting a stylus in settings
+<br>
+
+Create a note by surrounding text with `[[double brackets]]`. Notes can stand on their own, in between lines, or in the middle of a single line. Carriage returns work, but two spaces must be placed on an empty line to connect the surrounding lines into one note. To hide comments, use the `/*Boneyard syntax*/`.
+
+<br>
+
+
+### 3. Adding a new layer
 <br>
 
 Create a note by surrounding text with `[[double brackets]]`. Notes can stand on their own, in between lines, or in the middle of a single line. Carriage returns work, but two spaces must be placed on an empty line to connect the surrounding lines into one note. To hide comments, use the `/*Boneyard syntax*/`.
