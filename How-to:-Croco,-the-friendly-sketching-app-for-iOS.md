@@ -44,6 +44,7 @@ Go to the settings icon on the home screen
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_feeds_accounts_1.png)
 Click on Feeds and Accounts
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_feeds_accounts_2.png)
+
 Use the toggles to link to connected apps or accounts
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_feeds_accounts_3.png)
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_feeds_accounts_4.png)
@@ -57,10 +58,7 @@ Use the toggles to link to connected apps or accounts
 <br>
 
 Go to the settings icon on the home screen
-
-
-<img src="https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_1.png" style="width:100%; align="left">
-
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_1.png)
 
 Click on styluses and brushes
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_2.png)
