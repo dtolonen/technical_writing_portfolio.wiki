@@ -40,7 +40,15 @@ Click on the video to follow the process of setting up the app.
 ### 1. Adding reference feeds and social media accounts in settings
 <br>
 
-Create a note by surrounding text with `[[double brackets]]`. Notes can stand on their own, in between lines, or in the middle of a single line. Carriage returns work, but two spaces must be placed on an empty line to connect the surrounding lines into one note. To hide comments, use the `/*Boneyard syntax*/`.
+Go to the settings icon on the home screen
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_feeds_accounts_1.png)
+Click on Feeds and Accounts
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_feeds_accounts_2.png)
+Use the toggles to link to connected apps or accounts
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_feeds_accounts_3.png)
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_feeds_accounts_4.png)
+
+
 
 <br>
 
@@ -48,7 +56,15 @@ Create a note by surrounding text with `[[double brackets]]`. Notes can stand on
 ### 2. Connecting a stylus in settings
 <br>
 
-Create a note by surrounding text with `[[double brackets]]`. Notes can stand on their own, in between lines, or in the middle of a single line. Carriage returns work, but two spaces must be placed on an empty line to connect the surrounding lines into one note. To hide comments, use the `/*Boneyard syntax*/`.
+Go to the settings icon on the home screen
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_1.png)
+Click on styluses and brushes
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_2.png)
+Click on Connect styluses
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_3.png)
+Select the approriate stylus
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_4.png)
+
 
 <br>
 
@@ -56,6 +72,12 @@ Create a note by surrounding text with `[[double brackets]]`. Notes can stand on
 ### 3. Adding a new layer
 <br>
 
-Create a note by surrounding text with `[[double brackets]]`. Notes can stand on their own, in between lines, or in the middle of a single line. Carriage returns work, but two spaces must be placed on an empty line to connect the surrounding lines into one note. To hide comments, use the `/*Boneyard syntax*/`.
+Click on the layer icon on the toolshelf
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_adding_new_layer_2.png)
+Click on the `+` symbol to add a new layer
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_adding_new_layer_3.png)
+Name the layer if needed or click on the `x`symbol to delete the layer
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_adding_new_layer_4.png)
+
 
 <br>
