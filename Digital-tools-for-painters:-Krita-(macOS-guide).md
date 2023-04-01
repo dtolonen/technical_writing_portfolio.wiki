@@ -87,9 +87,9 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 <br><br>
 
 
-## 5. Techniques for the New Kids
+## 5. Creative Techniques for the New Kids
 
-- sdf
+- blah
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita11.png)
 
