@@ -20,6 +20,9 @@ To view the interactive Figma prototype for Croco, visit [this page](https://www
 
 ## Video walkthrough: setting up and getting to know the interface
 <br><br>
+Click on the video to follow the process of setting up the app.
+<br><br>
+
 
 <div align="left">
       <a href="http://dmitrytolonen.com/new_site/files/code/figma_prototype_domestika/figma_walkthrough.mp4">
