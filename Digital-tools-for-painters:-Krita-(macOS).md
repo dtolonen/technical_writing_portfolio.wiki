@@ -39,15 +39,23 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 
 ### The Advanced Color Selector Palette
 <br>
+
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita8.png)
+
 <br><br>
+
 ### The Brush Presets Palette
+
 <br>
+
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita9.png)
 
 <br><br>
+
 ### The Layers Palette
+
 <br>
+
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita10.png)
 
 <br><br>
