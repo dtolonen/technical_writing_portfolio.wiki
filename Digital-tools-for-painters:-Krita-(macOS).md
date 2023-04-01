@@ -54,7 +54,7 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 <br>
 
 - Click on the 'drop down' menu to reveal sets of brushes (e.g. 'RGBA' for paints or 'DEEVAD' for David Revoy's brushes)
-
+- Select a brush from the available brush icons 
 
 <br>
 
