@@ -42,9 +42,9 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita7.png)
 <br><br>
 
-## 4. The Main Docks 
+## 4. The Main Dockers 
 
-### The Advanced Color Selector Palette
+### The Advanced Color Selector Docker
 <br>
 
 - Pick a color from the outer circle. 
@@ -58,7 +58,7 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 
 
 
-### The Brush Presets Palette
+### The Brush Presets Docker
 
 <br>
 
@@ -71,7 +71,7 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 
 <br><br>
 
-### The Layers Palette
+### The Layers Docker
 
 <br>
 
