@@ -3,6 +3,8 @@ For Windows users, see this [page](krita.org)
 Now that we have [installed our workspace preferences](https://github.com/dtolonen/technical_writing_portfolio), we can familiarise ourselves with Krita's interface.
 <br><br>
 
+***
+
 
 ## Opening and Closing Krita, Creating and Saving a New Document
 
