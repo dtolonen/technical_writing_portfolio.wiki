@@ -24,7 +24,7 @@ Whenever you stop to think, get into the habit of clicking 'Save' - otherwise, y
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita4.png)
 
-
+<br><br><br>
 
 ## The Toolbar
 
@@ -49,7 +49,9 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita8.png)
 
-<br><br>
+<br><br><br>
+
+
 
 ### The Brush Presets Palette
 
