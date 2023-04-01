@@ -89,7 +89,22 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 
 ## 5. Techniques for the New Kids
 
+- sdf
 
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita11.png)
 
+<br><br>
+
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita12.png)
+
+<br><br>
+
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita13.png)
+
+<br><br>
+
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita14.png)
+
+<br><br>
 
 
