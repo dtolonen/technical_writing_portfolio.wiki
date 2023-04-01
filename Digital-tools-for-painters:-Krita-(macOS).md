@@ -18,14 +18,14 @@ To quit Krita, it is not enough to click on the red button - you also need to cl
 
 <br><br>
 
-## 2. Creating and Saving a New Document
+## 2. Creating, Saving and Opening a New Document
 
 
 To create a new document, click this icon (the document, not the program, contains your work)
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita3.png)
 
-Whenever you stop to think, get into the habit of clicking 'Save' - otherwise, you might lose your work. The first time you save, Krita will ask you to name your file and where you would like to keep your file.
+Whenever you stop to think, get into the habit of clicking 'Save' - otherwise, you might lose your work. The first time you save, Krita will ask you to name your file and where you would like to keep your file. The icon in the middle is how you can open an already saved document.
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita4.png)
 
