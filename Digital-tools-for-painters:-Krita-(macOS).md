@@ -22,3 +22,15 @@ Whenever you stop to think, get into the habit of clicking 'Save' - otherwise, y
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita4.png)
 
+
+At the top of the screen, you will find your toolbar. Here it is, chopped into three parts, left to right.
+<br><br>
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita5.png)
+<br><br>
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita6.png)
+<br><br>
+![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita7.png)
+<br><br>
+
+
+
