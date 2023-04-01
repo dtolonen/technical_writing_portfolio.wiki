@@ -57,7 +57,11 @@ Use the toggles to link to connected apps or accounts
 <br>
 
 Go to the settings icon on the home screen
-![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_1.png)
+
+
+<img src="https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_1.png" style="width:100%; align="left">
+
+
 Click on styluses and brushes
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_connect_stylus_2.png)
 Click on Connect styluses
