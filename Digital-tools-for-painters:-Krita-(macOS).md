@@ -6,7 +6,7 @@ Now that we have finished step 1 and [installed our workspace preferences](https
 ***
 
 
-## Opening and Closing Krita
+## 1. Opening and Closing Krita
 
 To open Krita, move your mouse to the bottom of the screen and click on the below icon on the dock 
 
@@ -18,7 +18,7 @@ To quit Krita, it is not enough to click on the red button - you also need to cl
 
 <br><br>
 
-## Opening and Closing Krita, Creating and Saving a New Document
+## 2. Creating and Saving a New Document
 
 
 To create a new document, click this icon (the document, not the program, contains your work)
@@ -31,7 +31,7 @@ Whenever you stop to think, get into the habit of clicking 'Save' - otherwise, y
 
 <br><br><br>
 
-## The Toolbar
+## 3. The Toolbar
 
 At the top of the screen, you will find your toolbar. Here it is, chopped into three parts, left to right.
 <br><br>
@@ -42,7 +42,7 @@ At the top of the screen, you will find your toolbar. Here it is, chopped into t
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/krita7.png)
 <br><br>
 
-## The Palettes
+## 4. The Main Docks 
 
 ### The Advanced Color Selector Palette
 <br>
