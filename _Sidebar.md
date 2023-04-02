@@ -1,6 +1,7 @@
 
 [Welcome](https://github.com/dtolonen/technical_writing_portfolio/wiki/Welcome)
 <br>
+
 [Infographics](https://github.com/dtolonen/technical_writing_portfolio/wiki/Infographics)
 <br>
 
