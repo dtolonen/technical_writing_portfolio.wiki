@@ -3,31 +3,22 @@
 # Table of Contents
 
 1. [Welcome](https://github.com/dtolonen/technical_writing_portfolio/wiki/Welcome)
-<br>
 
 2. [Infographics examples](https://github.com/dtolonen/technical_writing_portfolio/wiki/Infographics-examples)
-<br>
 
 3. [Creating a Flotato app for DevDovs (MacOS): English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Creating-a-Flotato-app-for-DevDovs-(MacOS):-English--and-Finnish)
-<br>
 
 4. [Beginners Guide to Notion](https://github.com/dtolonen/technical_writing_portfolio/wiki/Beginners-guide-to-Notion)
-<br>
 
 5. [Digital tools for traditional painters training: Krita (macOS guide)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Digital-tools-for-traditional-painters-training:-Krita-(macOS-guide))
-<br>
 
 6. [Fountain Syntax for Screenwriters](https://github.com/dtolonen/technical_writing_portfolio/wiki/Fountain-Syntax-for-Screenwriters)
-<br>
 
 7. [UX UI and How to: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/UX-UI-and-How-to:-Croco,-the-friendly-sketching-app-for-iOS)
-<br>
 
 8. [Video and longer form documentation for screenwriting tool: English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Video-and-longer-form-documentation-for-screenwriting-tool:-English-and-Finnish)
-<br>
 
 9. [Technical localisation: Finnish and English](https://github.com/dtolonen/technical_writing_portfolio/wiki/Technical-localisation:-Finnish-and-English)
-<br>
 
 
 
