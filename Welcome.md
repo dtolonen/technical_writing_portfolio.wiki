@@ -42,7 +42,7 @@ You will find a variety of documentation from more introductory functional docum
 | Brainstorming | Technical | HTML & CSS | UX/UI prototypes |
 | Development | Copywriting | Github Markdown | Vector & Raster Graphics |
 | Scheduling | Localisation | DITA XML | Infographics & 3D |
-| Quality Control | Screenwriting | Fountain | Video |
+| Quality Control | Screenwriting | Fountain | Video Editing |
 
 <br><br>
 
