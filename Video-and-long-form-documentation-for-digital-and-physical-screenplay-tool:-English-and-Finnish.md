@@ -20,7 +20,7 @@
 
 Plasticine on AVEKin tukema projekti ja käsikirjoitustyökalu, josta tulikin kirja. Lisätietoja osoitteessa: www.dmitrytolonen.com/writing.html  
 
-<br>Napauta kuvaa katsellaksesi video. <i>(click on the image to play the video)</i>
+<br>Napauta kuvaa katsellaksesi video. <i>(click on the image to play the video introduction)</i>
 <br><br>
 
 <div align="left">
