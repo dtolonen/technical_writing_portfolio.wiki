@@ -51,6 +51,7 @@ Stu and John discovered that they were simultaneously working on similar text-ba
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/fountain_example.gif)
 
+<i style="text-align:center">Click on the Gif to see the below steps</i>
 
 
 
