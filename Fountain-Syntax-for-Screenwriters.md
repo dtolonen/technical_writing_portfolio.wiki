@@ -36,6 +36,7 @@ Stu and John discovered that they were simultaneously working on similar text-ba
 - and transitions end with a `TO:` but you can also make a line a transition with the `>` symbol.
 - Finally, you can combine various emphasis e.g. `_underline_`, `*italics*` and `**bold**`.
 - For the complete Fountain syntax, see: https://fountain.io/syntax
+- Part of the Fountain concept is that there are really no prerequisites - you can write anywhere that supports plain text, without the need for proprietary file formats or software. For a list of applications that support turning Fountain to other formats, e.g. the open source Beat, see: [the Fountain site](https://fountain.io/apps)
 <br><br><br>
 
 
