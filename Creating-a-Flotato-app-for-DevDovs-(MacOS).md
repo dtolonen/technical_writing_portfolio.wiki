@@ -18,6 +18,7 @@ Click on the Gif to follow the steps
 - Click on 'Save to Applications'
 
 <br>
+
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/devdocs_flotato.gif)
 
 
@@ -41,6 +42,7 @@ Click on the Gif to follow the steps
 - Click on 'Apply'
 
 <br>
+
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/devdocs_flotato_adding_new_documentation.gif)
 
 
