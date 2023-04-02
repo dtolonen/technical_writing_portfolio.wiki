@@ -1,5 +1,19 @@
 <br><br>
 
+[matt@mattmurphy.rocks](mailto:matt@mattmurphy.rocks) | 651-204-3733 | [bitly.com/mattrocks_writes](https://github.com/mattrocks/resume/blob/main/bitly.com/mattrocks_writes)
+
+I am a technical writer and digital accessibility advocate with nearly 10 years experience in federal human resources. Hire me to proofread and edit business and technical documents, prepare English texts for translation, or ensure that your written message is both accessible and inclusive.
+
+
+- these are samples, not complete texts.
+- there will be Finnish and English language
+- presents a variety of documentation from more introductory functional documentation to shorter task-oriented documentation steps, to short and longer video tutorials and infographics.
+
+
+
+
+<br><br>
+
 ## Writing Samples
 
 1. [Welcome](https://github.com/dtolonen/technical_writing_portfolio/wiki/Welcome)
@@ -21,10 +35,6 @@
 9. [Technical localisation: Finnish and English](https://github.com/dtolonen/technical_writing_portfolio/wiki/Technical-localisation:-Finnish-and-English)
 
 <br>
-
-- these are samples, not complete texts.
-- there will be Finnish and English language
-- presents a variety of documentation from more introductory functional documentation to shorter task-oriented documentation steps, to short and longer video tutorials and infographics.
 
 
 <br><br>
