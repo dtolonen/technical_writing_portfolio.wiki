@@ -1,6 +1,6 @@
 
 
-<i>Note: These materials alternate between Finnish and English as they were delivered in multiple languages.</i>
+<i>Note: These materials alternate between Finnish and English to demonstrate their delivery in multiple languages.</i>
 
 <br><br>
 # Contents
