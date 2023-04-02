@@ -20,7 +20,7 @@
 [How to: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/How-to:-Croco,-the-friendly-sketching-app-for-iOS)
 <br>
 
-[Plasticine: digital and physical screenplay development tool](https://github.com/dtolonen/technical_writing_portfolio/wiki/Plasticine:-digital-and-physical-screenplay-development-tool)
+[Video and long form documentation for screenwriting tool: English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Video-and-long-form-documentation-for-screenwriting-tool:-English-and-Finnish)
 <br>
 
 [Technical localisation: Finnish and English](https://github.com/dtolonen/technical_writing_portfolio/wiki/Technical-localisation:-Finnish-and-English)
