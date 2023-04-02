@@ -2,7 +2,11 @@
 
 
 
-I am Dmitry Tolonen, a Finnish and Northern Irish creative with a background in film, animation, live performance, writing and research. Below you can see prepared samples (not complete texts) in both Finnish and English of technical, copy and ux related writing and graphic design. You will find a variety of documentation from more introductory functional documentation to shorter task-oriented documentation steps, short and longer video tutorials and infographics. For other work, like translation, illustration and film related work, please visit my [website](www.dmitrytolonen.com).
+I am Dmitry Tolonen, a Finnish and Northern Irish creative with a background in film, animation, live performance, writing and research. Below you can see prepared samples (not complete texts) in both Finnish and English of technical, copy and ux related writing and graphic design. 
+
+<br><br>
+
+You will find a variety of documentation from more introductory functional documentation to shorter task-oriented documentation steps, short and longer video tutorials and infographics. For other work, like translation, illustration and film related work, please visit my [website](www.dmitrytolonen.com).
 
 
 
