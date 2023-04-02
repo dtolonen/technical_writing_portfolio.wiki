@@ -11,8 +11,7 @@ Fountain comes from several sources. John August and Nima Yousefi developed Scri
 Stu and John discovered that they were simultaneously working on similar text-based screenplay formats, and merged them into what you see here. Other contributors to the spec include Martin Vilcans, Brett Terpstra, Jonathan Poritsky, Kent Tessman, and Clinton Torres.
 
 <br><br>
-For more on Fountain syntax, see: https://fountain.io/syntax
-<br><br><br>
+
 
 
 
@@ -36,7 +35,10 @@ For more on Fountain syntax, see: https://fountain.io/syntax
 - Parentheticals are simply in `(parenthesis)`.
 - and transitions end with a `TO:` but you can also make a line a transition with the `>` symbol.
 - Finally, you can combine various emphasis e.g. `_underline_`, `*italics*` and `**bold**`.
-<br><br>
+- For more on Fountain syntax, see: https://fountain.io/syntax
+<br><br><br>
+
+
 
 
 
