@@ -11,7 +11,7 @@
 [Beginners Guide to Notion](https://github.com/dtolonen/technical_writing_portfolio/wiki/Beginners-guide-to-Notion)
 <br>
 
-[Digital tools for traditional painters training: Krita (macOS guide)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Digital-tools-for-traditional-painters:-Krita-(macOS-guide))
+[Digital tools for traditional painters training: Krita (macOS guide)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Digital-tools-for-traditional-painters-training:-Krita-(macOS-guide))
 <br>
 
 [Fountain for Screenwriters (markdown syntax)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Fountain-for-Screenwriters--(markdown-syntax))
