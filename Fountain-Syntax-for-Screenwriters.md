@@ -49,9 +49,12 @@ Stu and John discovered that they were simultaneously working on similar text-ba
 
 <br>
 
+Click on the below Gif to see the examples in action
+
+<br>
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/fountain_example.gif)
 
-<p style="text-align:center"><i>Click on the Gif to see the below steps</i></p>
+
 
 
 
