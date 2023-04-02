@@ -35,7 +35,7 @@ Stu and John discovered that they were simultaneously working on similar text-ba
 - Parentheticals are simply in `(parenthesis)`.
 - and transitions end with a `TO:` but you can also make a line a transition with the `>` symbol.
 - Finally, you can combine various emphasis e.g. `_underline_`, `*italics*` and `**bold**`.
-- For more on Fountain syntax, see: https://fountain.io/syntax
+- For the complete Fountain syntax, see: https://fountain.io/syntax
 <br><br><br>
 
 
