@@ -38,8 +38,9 @@ Here is some text.
 | **Project Management** | **Writing** | **Markup** | **Design** |
  --- | --- | --- | --- 
 | Scheduling | Technical | HTML & CSS | UX/UI prototypes |
-| asdf | Copywriting | Github Markdown | vector & raster graphics |
-| Concept & development | Localisation | DITA XML | infographics |
+| QC | Copywriting | Github Markdown | Vector & Raster Graphics |
+| Brainstorming | Localisation | DITA XML | Infographics |
+| Development | Film Professional | Fountain | 3D & Video |
 
 ![image](https://github.com/dtolonen/The_Shortcut_Helsinki_Python_for_Data_Analysis/raw/master/theshortcut_catalyst_logos.png)
 
