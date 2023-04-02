@@ -5,6 +5,9 @@
 [Infographics](https://github.com/dtolonen/technical_writing_portfolio/wiki/Infographics)
 <br>
 
+[Creating a Flotato app for DevDovs (MacOS)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Creating-a-Flotato-app-for-DevDovs-(MacOS))
+<br>
+
 [Beginners Guide to Notion](https://github.com/dtolonen/technical_writing_portfolio/wiki/Beginners-guide-to-Notion)
 <br>
 
