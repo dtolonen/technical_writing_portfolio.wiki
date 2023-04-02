@@ -20,7 +20,7 @@
 [UX UI and How to: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/UX-UI-and-How-to:-Croco,-the-friendly-sketching-app-for-iOS)
 <br>
 
-[Video and long form documentation for screenwriting tool: English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Video-and-long-form-documentation-for-screenwriting-tool:-English-and-Finnish)
+[Video and longer form documentation for screenwriting tool: English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Video-and-longer-form-documentation-for-screenwriting-tool:-English-and-Finnish)
 <br>
 
 [Technical localisation: Finnish and English](https://github.com/dtolonen/technical_writing_portfolio/wiki/Technical-localisation:-Finnish-and-English)
