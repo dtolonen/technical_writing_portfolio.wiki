@@ -20,7 +20,7 @@ To view the interactive Figma prototype for Croco, visit [this page](https://www
 
 ## Video walkthrough: setting up and getting to know the interface
 
-Click on the video to follow the process of setting up and come back to see practical examples.
+Click on the video to follow the process of setting up and come back to get practical examples.
 <br><br>
 
 
