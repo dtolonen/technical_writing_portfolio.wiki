@@ -22,7 +22,7 @@ Click on the Gif to follow the steps
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/devdocs_flotato.gif)
 
-<br>
+<br><br>
 
 ## Adding and Removing new Documentation in oue DevDocs App 
 <br>
