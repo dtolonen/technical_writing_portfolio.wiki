@@ -20,11 +20,11 @@
 
 9. [Technical localisation: Finnish and English](https://github.com/dtolonen/technical_writing_portfolio/wiki/Technical-localisation:-Finnish-and-English)
 
+<br>
 
-
--  These are samples, not complete texts.
-- 
-
+- these are samples, not complete texts.
+- there will be Finnish and English language
+- presents a variety of documentation from more introductory functional documentation to shorter task-oriented documentation steps, to short and longer video tutorials and infographics.
 
 
 
