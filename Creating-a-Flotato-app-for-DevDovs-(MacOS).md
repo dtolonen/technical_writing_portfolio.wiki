@@ -1,6 +1,6 @@
 <br>
 
-[Flotato](https://flotato.com) is a tool from Morten Just Petersen for creating desktop apps out of web services such as Gmail, Facebook or Netflix. In this quick walkthrough, we will create an app for the DevDocs website and learn how to add new documentation in DevDocs.
+[Flotato](https://flotato.com) is a tool from Morten Just Petersen for creating desktop apps out of web services such as Gmail, Facebook or Netflix. In this quick walkthrough, we will create a Flotato app for the DevDocs website and learn how to add new documentation in DevDocs.
 
 ***
 <br>
