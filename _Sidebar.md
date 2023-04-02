@@ -23,6 +23,6 @@
 [Plasticine: digital and physical screenplay development tool](https://github.com/dtolonen/technical_writing_portfolio/wiki/Plasticine:-digital-and-physical-screenplay-development-tool)
 <br>
 
-[Technical Localisation](https://github.com/dtolonen/technical_writing_portfolio/wiki/Technical-localisation)
+[Technical localisation (English and Finnish)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Technical-localisation-(English-and-Finnish))
 <br>
 
