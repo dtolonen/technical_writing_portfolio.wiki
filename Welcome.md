@@ -1,8 +1,10 @@
 <br>
 
-website address
+www.dmitrytolonen.com
 
-I am a technical writer and digital accessibility advocate with nearly 10 years experience in federal human resources. Hire me to proofread and edit business and technical documents, prepare English texts for translation, or ensure that your written message is both accessible and inclusive.
+I am a Finnish and Northern Irish creative with a background in film, animation, live performance, writing and research.
+
+/* Hire me to proofread and edit business and technical documents, prepare English texts for translation, or ensure that your written message is both accessible and inclusive. */
 
 
 - these are samples, not complete texts.
@@ -16,23 +18,22 @@ I am a technical writer and digital accessibility advocate with nearly 10 years 
 
 ## Writing Samples
 
-1. [Welcome](https://github.com/dtolonen/technical_writing_portfolio/wiki/Welcome)
 
-2. [Infographics examples](https://github.com/dtolonen/technical_writing_portfolio/wiki/Infographics-examples)
+1. [Infographics examples](https://github.com/dtolonen/technical_writing_portfolio/wiki/Infographics-examples)
 
-3. [Creating a Flotato app for DevDovs (MacOS): English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Creating-a-Flotato-app-for-DevDovs-(MacOS):-English--and-Finnish)
+2. [Creating a Flotato app for DevDovs (MacOS): English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Creating-a-Flotato-app-for-DevDovs-(MacOS):-English--and-Finnish)
 
-4. [Beginners Guide to Notion](https://github.com/dtolonen/technical_writing_portfolio/wiki/Beginners-guide-to-Notion)
+3. [Beginners Guide to Notion](https://github.com/dtolonen/technical_writing_portfolio/wiki/Beginners-guide-to-Notion)
 
-5. [Digital tools for traditional painters training: Krita (macOS guide)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Digital-tools-for-traditional-painters-training:-Krita-(macOS-guide))
+4. [Digital tools for traditional painters training: Krita (macOS guide)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Digital-tools-for-traditional-painters-training:-Krita-(macOS-guide))
 
-6. [Fountain Syntax for Screenwriters](https://github.com/dtolonen/technical_writing_portfolio/wiki/Fountain-Syntax-for-Screenwriters)
+5. [Fountain Syntax for Screenwriters](https://github.com/dtolonen/technical_writing_portfolio/wiki/Fountain-Syntax-for-Screenwriters)
 
-7. [UX UI and How to: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/UX-UI-and-How-to:-Croco,-the-friendly-sketching-app-for-iOS)
+6. [UX UI and How to: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/UX-UI-and-How-to:-Croco,-the-friendly-sketching-app-for-iOS)
 
-8. [Video and longer form documentation for screenwriting tool: English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Video-and-longer-form-documentation-for-screenwriting-tool:-English-and-Finnish)
+7. [Video and longer form documentation for screenwriting tool: English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Video-and-longer-form-documentation-for-screenwriting-tool:-English-and-Finnish)
 
-9. [Technical localisation: Finnish and English](https://github.com/dtolonen/technical_writing_portfolio/wiki/Technical-localisation:-Finnish-and-English)
+8. [Technical localisation: Finnish and English](https://github.com/dtolonen/technical_writing_portfolio/wiki/Technical-localisation:-Finnish-and-English)
 
 <br>
 
