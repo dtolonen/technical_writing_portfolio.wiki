@@ -2,7 +2,7 @@
 [Welcome](https://github.com/dtolonen/technical_writing_portfolio/wiki/Welcome)
 <br>
 
-[Infographics](https://github.com/dtolonen/technical_writing_portfolio/wiki/Infographics)
+[Infographics examples](https://github.com/dtolonen/technical_writing_portfolio/wiki/Infographics-examples)
 <br>
 
 [Creating a Flotato app for DevDovs (MacOS): English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Creating-a-Flotato-app-for-DevDovs-(MacOS):-English--and-Finnish)
