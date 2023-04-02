@@ -1,6 +1,6 @@
 
 
-# Writing Samples
+## Writing Samples
 
 1. [Welcome](https://github.com/dtolonen/technical_writing_portfolio/wiki/Welcome)
 
