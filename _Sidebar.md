@@ -1,4 +1,6 @@
 
+[Home](https://github.com/dtolonen/technical_writing_portfolio/wiki)
+
 [Welcome](https://github.com/dtolonen/technical_writing_portfolio/wiki/Welcome)
 <br>
 
