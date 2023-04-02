@@ -14,7 +14,7 @@
 [Digital tools for traditional painters training: Krita (macOS guide)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Digital-tools-for-traditional-painters-training:-Krita-(macOS-guide))
 <br>
 
-[Fountain for Screenwriters (markdown syntax)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Fountain-for-Screenwriters--(markdown-syntax))
+[Fountain Syntax for Screenwriters](https://github.com/dtolonen/technical_writing_portfolio/wiki/Fountain-Syntax-for-Screenwriters)
 <br>
 
 [How to: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/How-to:-Croco,-the-friendly-sketching-app-for-iOS)
