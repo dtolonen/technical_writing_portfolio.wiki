@@ -40,7 +40,7 @@ Here is some text.
 | Scheduling | Technical | HTML & CSS | UX/UI prototypes |
 | Brainstorming | Copywriting | Github Markdown | Vector & Raster Graphics |
 | Development | Localisation | DITA XML | Infographics |
-| Quality Control | Film Professional | Fountain | 3D & Video |
+| Quality Control | Screenwriting background | Fountain | 3D & Video |
 
 ![image](https://github.com/dtolonen/The_Shortcut_Helsinki_Python_for_Data_Analysis/raw/master/theshortcut_catalyst_logos.png)
 
