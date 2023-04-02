@@ -1,6 +1,6 @@
-<br><br>
+<br>
 
-[matt@mattmurphy.rocks](mailto:matt@mattmurphy.rocks) | 651-204-3733 | [bitly.com/mattrocks_writes](https://github.com/mattrocks/resume/blob/main/bitly.com/mattrocks_writes)
+website address
 
 I am a technical writer and digital accessibility advocate with nearly 10 years experience in federal human resources. Hire me to proofread and edit business and technical documents, prepare English texts for translation, or ensure that your written message is both accessible and inclusive.
 
