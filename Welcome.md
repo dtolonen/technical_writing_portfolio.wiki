@@ -37,7 +37,6 @@ I am a technical writer and digital accessibility advocate with nearly 10 years 
 <br>
 
 
-<br><br>
 
 ## Related Skills
 
@@ -48,5 +47,5 @@ I am a technical writer and digital accessibility advocate with nearly 10 years 
 | Development | Localisation | DITA XML | Infographics |
 | Quality Control | Screenwriting Background | Fountain | 3D & Video |
 
-
+<br><br>
 
