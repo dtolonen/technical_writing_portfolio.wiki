@@ -4,10 +4,13 @@
 
 <br><br>
 # Contents
+
 <br>
+
 1. [Video: Johdanto Plasticineen Scrivener-ympäristössä (digiversio)](#1-video-johdanto-plasticineen-scrivener-ympäristössä-digiversio)
 2. [Introduction to Plasticine (notebook version)](#2-introduction-to-plasticine-notebook-version)
 3. [Teoriaa: Yleistä Plasticine-käsikirjoitustyökalusta](#3-teoriaa-yleistä-plasticine-käsikirjoitustyökalusta)
+
 <br><br><br><br>
 
 
