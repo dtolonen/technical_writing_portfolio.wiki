@@ -1,7 +1,5 @@
 ### Technical Translation Samples: 
 
-<br>
-
 - <a href="https://www.dmitrytolonen.com/files/finnwind.pdf" target="_blank">Finnwind</a> contract, website, operational manual translations for wind and solar energy company
 
 - <a href="https://www.dmitrytolonen.com/files/kaspersky.pdf" target="_blank">Kaspersky </a>software HMTL user manual file translation
@@ -19,8 +17,6 @@
 <br>
 
 ### Advertising and Marketing translation samples:
-
-<br>
 
 - <a href="files/triumph_classics.pdf" target="_blank">Triumph motorcycles</a>
 
