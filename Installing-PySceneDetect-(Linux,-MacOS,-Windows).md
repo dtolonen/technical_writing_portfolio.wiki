@@ -21,14 +21,14 @@ Install the rest of the dependencies via pip:
 - tqdm: pip install tqdm
 - appdirs: pip install appdirs
 - PyAV: pip install av
-- OpenCV: pip install opencv-python (in this case, included below) 
+- OpenCV: pip install opencv-python 
 - ffmpeg: pip install ffmpeg
 - mkvtoolnix: pip install pymkv
 
 
 ## Installation of PySceneDetect
 
-- PySceneDetect (including OpenCV):  pip install --upgrade scenedetect[opencv]
+- PySceneDetect: pip install --upgrade scenedetect
 
 
 
