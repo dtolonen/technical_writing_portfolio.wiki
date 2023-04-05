@@ -20,22 +20,22 @@
 
 ### Advertising and Marketing Translation Samples:
 
-- <a href="files/triumph_classics.pdf" target="_blank">Triumph motorcycles</a>
+- <a href="https://www.dmitrytolonen.com/files/triumph_classics.pdf" target="_blank">Triumph motorcycles</a>
 
-- <a href="files/konecranes.pdf" target="_blank">Konecranes</a>
+- <a href="https://www.dmitrytolonen.com/files/konecranes.pdf" target="_blank">Konecranes</a>
 
-- <a href="files/visit_finland.pdf" target="_blank">Visit Finland</a>
+- <a href="https://www.dmitrytolonen.com/files/visit_finland.pdf" target="_blank">Visit Finland</a>
 
-- <a href="files/tikkurila.pdf" target="_blank">Tikkurila</a>
+- <a href="https://www.dmitrytolonen.com/files/tikkurila.pdf" target="_blank">Tikkurila</a>
 
-- <a href="files/kemira.pdf" target="_blank">Kemira</a>
+- <a href="https://www.dmitrytolonen.com/files/kemira.pdf" target="_blank">Kemira</a>
 
 
 
 
 ***
 
-For more writing and translation work, please visit: www.dmitrytolonen.com
+For more writing and translation work, please visit: <a href="https://www.dmitrytolonen.com" target="_blank">www.dmitrytolonen.com</a>
 
 
 <br>
