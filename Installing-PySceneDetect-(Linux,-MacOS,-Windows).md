@@ -21,9 +21,13 @@ You might consider using PySceneDetect e.g. if you wanted to:
 
 ## Prerequisites
 
+<br>
+
 Larger dependencies: 
 - Python (follow the instructions at: https://www.python.org)
 - pip (see here: https://pip.pypa.io/en/stable/installation/)
+
+<br>
 
 Install the rest of the dependencies via pip: 
 - Numpy (python package): pip install numpy
@@ -49,7 +53,7 @@ Install the rest of the dependencies via pip:
 
 The PySceneDetect website offers a link to a sample James Bond file with which to test PySceneDetect. Get the file from here: https://scenedetect.com/en/latest/examples/usage-example/
 
-<br><br>
+<br>
 
 In your terminal, navigate to where you have an mp4 video file: 
 
