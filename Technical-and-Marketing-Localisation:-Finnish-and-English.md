@@ -4,7 +4,7 @@
 
 - <a href="files/finnwind.pdf" target="_blank">Finnwind</a> – contract, website, operational manual translations for wind and solar energy company.
 
-- <a href="files/kaspersky.pdf" target="_blank">Kaspersky</a>software HMTL user manual file translation
+- <a href="files/kaspersky.pdf" target="_blank">Kaspersky </a>software HMTL user manual file translation
 
 - <a href="files/canon.pdf" target="_blank">Canon</a> Film and photography Translation of two Canon related books: Better Images with Canon Legria Camcorders and Better Images with Canon Lenses and Flashes by Jukka Kolari
 
