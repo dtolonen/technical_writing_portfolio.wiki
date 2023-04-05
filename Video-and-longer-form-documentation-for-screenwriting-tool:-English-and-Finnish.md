@@ -24,7 +24,7 @@ Plasticine on AVEKin tukema projekti ja käsikirjoitustyökalu, josta tulikin ki
 <br><br>
 
 <div align="left">
-      <a href="http://dmitrytolonen.com/new_site/files/plasticine_digital.mp4">
+      <a href="http://dmitrytolonen.com/files/plasticine_digital.mp4">
          <img src="https://github.com/dtolonen/technical_writing_portfolio/blob/main/plasticine_demo_v1_screengrab.png" style="width:100%;">
       </a>
 </div>
