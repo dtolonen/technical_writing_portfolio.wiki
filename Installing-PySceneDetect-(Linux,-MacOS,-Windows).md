@@ -62,7 +62,7 @@ In your terminal, navigate to where you have an mp4 video file:
 
 <br>
 
-## Expected result
+## Expected Behaviour
 
 - using the above command, the folder should be populated with a CSV file and several images from the video. 
 - if the result differs from what you desired, tweak the parametres following the instructions on [this page](https://scenedetect.com/en/latest/examples/usage-example/#tweaking-detection-parameters).  
