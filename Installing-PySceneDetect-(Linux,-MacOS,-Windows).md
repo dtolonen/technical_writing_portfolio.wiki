@@ -11,7 +11,7 @@ You might consider using PySceneDetect e.g. if you wanted to:
 
 ## Prerequisites
 
-Installing dependencies: 
+Installing larger dependencies: 
 - Python (follow the instructions at: https://www.python.org)
 - pip (see here: https://pip.pypa.io/en/stable/installation/)
 
@@ -23,10 +23,11 @@ Installing the rest of the dependencies via pip:
 - PyAV: pip install av
 - ffmpeg: pip install ffmpeg
 - mkvtoolnix: pip install pymkv
+- OpenCV (included below) 
 
-## Installation
+## Installation of PySceneDetect
 
-- PySceneDetect including OpenCV:  pip install --upgrade scenedetect[opencv]
+- PySceneDetect (including OpenCV):  pip install --upgrade scenedetect[opencv]
 
 
 
