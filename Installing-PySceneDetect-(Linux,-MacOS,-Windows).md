@@ -2,10 +2,11 @@
 
 ![image](https://scenedetect.com/en/latest/img/pyscenedetect_logo_small.png)
 
-***
-
 
 [PySceneDetect](https://scenedetect.com/en/latest/) is a command-line tool from [Brandon Castellano](https://scenedetect.com/en/latest/) to detect scene changes in a video file and carry out tasks based on that data.
+
+***
+
 
 <br>
 
