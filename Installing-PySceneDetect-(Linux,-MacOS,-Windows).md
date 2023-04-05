@@ -30,21 +30,21 @@ Larger dependencies:
 <br>
 
 Install the rest of the dependencies via pip: 
-- Numpy (python package): pip install numpy
-- Click: pip install Click
-- tqdm: pip install tqdm
-- appdirs: pip install appdirs
-- PyAV: pip install av
-- OpenCV: pip install opencv-python 
-- ffmpeg: pip install ffmpeg
-- mkvtoolnix: pip install pymkv
+- Numpy (python package): `pip install numpy`
+- Click: `pip install Click`
+- tqdm: `pip install tqdm`
+- appdirs: `pip install appdirs`
+- PyAV: `pip install av`
+- OpenCV: `pip install opencv-python` 
+- ffmpeg: `pip install ffmpeg`
+- mkvtoolnix: `pip install pymkv`
 
 
 <br>
 
 ## Installation of PySceneDetect
 
-- PySceneDetect: pip install --upgrade scenedetect
+- PySceneDetect: `pip install --upgrade scenedetect`
 
 
 <br>
@@ -57,7 +57,7 @@ The PySceneDetect website offers a link to a sample James Bond file with which t
 
 In your terminal, navigate to where you have an mp4 video file: 
 
-- cd [folder_name] (you can also type in 'cd' and drag the folder in the terminal window and hit 'Enter')
+- `cd [folder_name]` (you can also type in 'cd' and drag the folder in the terminal window and hit 'Enter')
 - type the following line in your terminal: scenedetect `--input goldeneye.mp4 detect-adaptive list-scenes save-images`
 
 <br>
