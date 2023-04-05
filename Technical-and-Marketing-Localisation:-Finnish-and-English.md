@@ -22,5 +22,19 @@
 
 <br>
 
+- <a href="files/triumph_classics.pdf" target="_blank">Triumph motorcycles</a>
+
+- <a href="files/konecranes.pdf" target="_blank">Konecranes</a>
+
+- <a href="files/visit_finland.pdf" target="_blank">Visit Finland</a>
+
+- <a href="files/tikkurila.pdf" target="_blank">Tikkurila</a>
+
+- <a href="files/kemira.pdf" target="_blank">Kemira</a>
+
+
+
+
+***
 
 For more writing and translation work, please visit: www.dmitrytolonen.com
