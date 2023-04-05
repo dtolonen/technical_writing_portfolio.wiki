@@ -18,7 +18,7 @@
 
 <br>
 
-### Advertising and Marketing translation samples:
+### Advertising and Marketing Translation Samples:
 
 - <a href="files/triumph_classics.pdf" target="_blank">Triumph motorcycles</a>
 
