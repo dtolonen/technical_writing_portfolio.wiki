@@ -6,7 +6,7 @@
 
 - <a href="https://www.dmitrytolonen.com/files/kaspersky.pdf" target="_blank">Kaspersky </a>software HMTL user manual file translation
 
-- <a href="https://www.dmitrytolonen.com/files/canon.pdf" target="_blank">Canon</a> Film and photography Translation of two Canon related books: Better Images with Canon Legria Camcorders and Better Images with Canon Lenses and Flashes by Jukka Kolari
+- <a href="https://www.dmitrytolonen.com/files/canon.pdf" target="_blank">Canon</a> Film and photography Translation of two Canon related books
 
 - <a href="https://www.dmitrytolonen.com/files/Garmin_sykemittari_FI_to_EN_technical_user_manual.pdf" target="_blank">Garmin</a> heart rate monitor user manual
 
