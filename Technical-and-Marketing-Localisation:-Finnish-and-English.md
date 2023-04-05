@@ -2,7 +2,7 @@
 
 <br><br>
 
-- <a href="https://www.dmitrytolonen.com/files/finnwind.pdf" target="_blank">Finnwind</a> – contract, website, operational manual translations for wind and solar energy company.
+- <a href="https://www.dmitrytolonen.com/files/finnwind.pdf" target="_blank">Finnwind</a> – contract, website, operational manual translations for wind and solar energy company
 
 - <a href="https://www.dmitrytolonen.com/files/kaspersky.pdf" target="_blank">Kaspersky </a>software HMTL user manual file translation
 
@@ -15,3 +15,6 @@
 - <a href="https://www.dmitrytolonen.com/files/synlab_neobona.pdf" target="_blank"> Synlab Neobona</a> prenatal test requisition form
 
 - <a href="https://www.dmitrytolonen.com/files/abloy.pdf" target="_blank">Abloy locks</a> key cabinet and software manual
+
+
+## Advertising and Marketing translations
