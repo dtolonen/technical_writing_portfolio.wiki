@@ -1,6 +1,6 @@
-## Technical and Marketing translation samples: 
+### Technical and Marketing translation samples: 
 
-<br><br>
+<br>
 
 - <a href="https://www.dmitrytolonen.com/files/finnwind.pdf" target="_blank">Finnwind</a> – contract, website, operational manual translations for wind and solar energy company
 
@@ -17,4 +17,6 @@
 - <a href="https://www.dmitrytolonen.com/files/abloy.pdf" target="_blank">Abloy locks</a> key cabinet and software manual
 
 
-## Advertising and Marketing translations
+### Advertising and Marketing translations
+
+<br>
