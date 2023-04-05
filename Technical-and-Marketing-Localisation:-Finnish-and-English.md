@@ -1,4 +1,4 @@
-### Technical and Marketing translation samples: 
+### Technical Translation Samples: 
 
 <br>
 
@@ -21,3 +21,6 @@
 ### Advertising and Marketing translation samples:
 
 <br>
+
+
+For more writing and translation work, please visit: www.dmitrytolonen.com
