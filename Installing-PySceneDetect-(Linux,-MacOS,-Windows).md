@@ -31,7 +31,7 @@ Installing the rest of the dependencies via pip:
 
 
 
-## First run
+## First test of PySceneDetect
 
 asd
 
