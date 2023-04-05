@@ -9,6 +9,9 @@
 [Creating a Flotato app for DevDovs (MacOS): English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Creating-a-Flotato-app-for-DevDovs-(MacOS):-English--and-Finnish)
 <br>
 
+[Installing PySceneDetect (Linux, MacOS, Windows)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Installing-PySceneDetect-(Linux,-MacOS,-Windows))
+<br>
+
 [Beginners Guide to Notion](https://github.com/dtolonen/technical_writing_portfolio/wiki/Beginners-guide-to-Notion)
 <br>
 
