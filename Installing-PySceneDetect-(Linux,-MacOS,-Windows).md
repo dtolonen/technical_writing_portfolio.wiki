@@ -1,5 +1,8 @@
 ## Summary 
 
+![image](https://scenedetect.com/en/latest/img/pyscenedetect_logo_small.png)
+
+
 [PySceneDetect](https://scenedetect.com/en/latest/) is a command-line tool from [Brandon Castellano](https://scenedetect.com/en/latest/) to detect scene changes in a video file and carry out tasks based on that data.
 
 ## Example
@@ -34,9 +37,23 @@ Install the rest of the dependencies via pip:
 
 ## First test of PySceneDetect
 
-asd
+The PySceneDetect website offers a link to a sample James Bond file with which to test PySceneDetect. Get the file from here: https://scenedetect.com/en/latest/examples/usage-example/
+
+<br><br>
+
+In your terminal, navigate to where you have an mp4 video file: 
+
+- cd [folder_name] (you can also type in 'cd' and drag the folder in the terminal window and hit 'Enter')
+- type the following line in your terminal: scenedetect `--input goldeneye.mp4 detect-adaptive list-scenes save-images``
+
+## Expected result
+
+- using the above command, the folder should be populated with a CSV file and several images from the video. 
+- if the result differs from what you desired, tweak the parametres following the instructions on [this page](https://scenedetect.com/en/latest/examples/usage-example/#tweaking-detection-parameters).  
+
+
 
 
 ## Reference
 
-You can find a Usage Example on this page: https://scenedetect.com/en/latest/examples/usage-example/
+You can find the Github repository for PySceneDetect on this page: https://github.com/Breakthrough/PySceneDetect
