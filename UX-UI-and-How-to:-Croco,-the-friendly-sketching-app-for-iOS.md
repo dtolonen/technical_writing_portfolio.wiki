@@ -25,7 +25,7 @@ Click on the video to follow the process of setting up and come back to get prac
 
 
 <div align="left">
-      <a href="http://dmitrytolonen.com/new_site/files/code/figma_prototype_domestika/figma_walkthrough.mp4">
+      <a href="http://dmitrytolonen.com/files/code/figma_prototype_domestika/figma_walkthrough.mp4">
          <img src="https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_welcome.png" style="width:100%;">
       </a>
 </div>
