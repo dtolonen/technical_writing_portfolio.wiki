@@ -18,6 +18,6 @@
 
 <br>
 
-### Advertising and Marketing translations
+### Advertising and Marketing translation samples:
 
 <br>
