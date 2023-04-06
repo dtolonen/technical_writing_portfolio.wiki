@@ -10,7 +10,7 @@
 <br><br>
 > Stu and John discovered that they were simultaneously working on similar text-based screenplay formats, and merged them into what you see here. Other contributors to the spec include Martin Vilcans, Brett Terpstra, Jonathan Poritsky, Kent Tessman, and Clinton Torres.
 
-<br><br>
+<br>
 `https://fountain.io/`
 
 <br><br>
