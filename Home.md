@@ -41,7 +41,7 @@ Please select a page from the blue links on the right or from the list below.
 
 ## Related Skills
 
-| **Project Management** | **Writing** | **Markup** | **Design** |
+| **Project Management** | **Writing** | **Markup (basics)** | **Design** |
  --- | --- | --- | --- 
 | Brainstorming | Technical | HTML & CSS | UX/UI prototypes |
 | Development | Copywriting | Github Markdown | Vector & Raster Graphics |
