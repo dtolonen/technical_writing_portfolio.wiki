@@ -1,7 +1,7 @@
 <br>
 
 
-### Who made Fountain? 
+### What is Fountain? 
 
 <br>
 
