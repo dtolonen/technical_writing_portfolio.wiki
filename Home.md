@@ -41,11 +41,11 @@ Please select a page from the blue links on the right or from the list below.
 
 ## Related Skills
 
-| **Project Management** | **Writing** | **Markup (basic)** | **Design** |
+| **Project Management** | **Writing** | **Markup** | **Design** |
  --- | --- | --- | --- 
-| Brainstorming | Technical | HTML & CSS | UX/UI prototypes |
+| Brainstorming | Technical | HTML & CSS basics | UX/UI prototypes |
 | Development | Copywriting | Github Markdown | Vector & Raster Graphics |
-| Scheduling | Localisation | DITA XML | Infographics & 3D |
+| Scheduling | Localisation | DITA XML basics | Infographics & 3D basic |
 | Quality Control | Screenwriting | Fountain | Video Editing |
 
 <br><br>
