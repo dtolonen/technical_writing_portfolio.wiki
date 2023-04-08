@@ -45,7 +45,7 @@ Please select a page from the blue links on the right or from the list below.
  --- | --- | --- | --- 
 | Brainstorming | Technical | HTML & CSS basics | UX/UI prototypes |
 | Development | Copywriting | Github Markdown | Vector & Raster Graphics |
-| Scheduling | Localisation | DITA XML basics | Infographics & 3D basic |
+| Scheduling | Localisation | DITA XML basics | Infographics & 3D basics |
 | Quality Control | Screenwriting | Fountain | Video Editing |
 
 <br><br>
