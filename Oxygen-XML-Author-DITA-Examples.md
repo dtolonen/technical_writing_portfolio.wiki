@@ -1,7 +1,6 @@
-<br>
 
 <i>Short examples of technical texts completed in the Oxygen XML Author application.</i>
-<br>
+<br><br>
 
 1. Oxygen XML Author - Webinar： Getting started with DITA using oXygen XML Editor
 - [PDF export version](https://github.com/dtolonen/technical_writing_portfolio/blob/main/MobilePhone.pdf)
