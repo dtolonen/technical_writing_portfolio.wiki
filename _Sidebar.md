@@ -21,7 +21,7 @@
 [Fountain Syntax for Screenwriters](https://github.com/dtolonen/technical_writing_portfolio/wiki/Fountain-Syntax-for-Screenwriters)
 <br>
 
-[UX UI and How to: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/UX-UI-and-How-to:-Croco,-the-friendly-sketching-app-for-iOS)
+[UX, UI and Video How To: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/UX,-UI-and-Video-How-To:-Croco,-the-friendly-sketching-app-for-iOS)
 <br>
 
 [Video and longer form documentation for screenwriting tool: English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Video-and-longer-form-documentation-for-screenwriting-tool:-English-and-Finnish)
