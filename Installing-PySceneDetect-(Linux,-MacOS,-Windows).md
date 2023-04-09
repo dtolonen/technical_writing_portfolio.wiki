@@ -68,6 +68,12 @@ In your terminal, navigate to where you have an mp4 video file:
 - if the result differs from what you desired, tweak the parametres following the instructions on [this page](https://scenedetect.com/en/latest/examples/usage-example/#tweaking-detection-parameters).  
 
 
+<br>
+
+## Oxygen XML Author DITA version
+- [PDF export version](https://github.com/dtolonen/technical_writing_portfolio/blob/main/pyscenedetect.pdf)
+- [Zipped Oxygen XML Author project folder](https://github.com/dtolonen/technical_writing_portfolio/blob/main/pyscenedetect.zip)
+
 
 <br>
 
