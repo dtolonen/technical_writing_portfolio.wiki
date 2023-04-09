@@ -83,7 +83,7 @@ Create a note by surrounding text with `[[double brackets]]`. Notes can stand on
 
 <br>
 
-Example: This is a line of dialogue with `[[Oh, wait, maybe this kind of shallow?]]` a subtle message. 
+Example: This is a line of dialogue with `[[Oh, wait, maybe this is kind of shallow?]]` a subtle message. 
 
 <br><br>
 
