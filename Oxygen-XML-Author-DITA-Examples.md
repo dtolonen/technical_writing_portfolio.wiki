@@ -8,12 +8,12 @@
 
 <br>
 
-###  []()
-- 
-- 
+### Fountain Syntax for Screenwriters  
+- [PDF export version](https://github.com/dtolonen/technical_writing_portfolio/blob/main/fountain.pdf)
+- [Zipped Oxygen XML Author project folder](https://github.com/dtolonen/technical_writing_portfolio/blob/main/fountain.zip)
 
 <br>
 
-###  []()
-- 
-- 
+### 
+- [PDF export version]()
+- [Zipped Oxygen XML Author project folder]()
