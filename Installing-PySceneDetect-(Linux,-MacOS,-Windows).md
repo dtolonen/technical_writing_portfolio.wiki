@@ -58,7 +58,7 @@ The PySceneDetect website offers a link to a sample James Bond file with which t
 In your terminal, navigate to where you have an mp4 video file: 
 
 - `cd [folder_name]` (you can also type in 'cd' and drag the folder in the terminal window and hit 'Enter')
-- type the following line in your terminal: scenedetect `--input goldeneye.mp4 detect-adaptive list-scenes save-images`
+- type the following line in your terminal: `scenedetect --input goldeneye.mp4 detect-adaptive list-scenes save-images`
 
 <br>
 
