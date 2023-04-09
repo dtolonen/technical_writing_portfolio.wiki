@@ -14,6 +14,6 @@
 
 <br>
 
-### 
-- [PDF export version]()
-- [Zipped Oxygen XML Author project folder]()
+### Installing PySceneDetect (Linux, MacOS, Windows)
+- [PDF export version](https://github.com/dtolonen/technical_writing_portfolio/blob/main/pyscenedetect.pdf)
+- [Zipped Oxygen XML Author project folder](https://github.com/dtolonen/technical_writing_portfolio/blob/main/pyscenedetect.zip)
