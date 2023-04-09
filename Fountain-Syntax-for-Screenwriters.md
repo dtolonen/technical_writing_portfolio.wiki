@@ -128,3 +128,13 @@ Example:
 
 
 <br><br>
+
+
+
+## Oxygen XML Author DITA version
+- [PDF export version](https://github.com/dtolonen/technical_writing_portfolio/blob/main/fountain.pdf)
+- [Zipped Oxygen XML Author project folder](https://github.com/dtolonen/technical_writing_portfolio/blob/main/fountain.zip)
+
+
+
+<br><br>
