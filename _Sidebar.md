@@ -36,7 +36,7 @@
 [UI (Figma prototype), Video How To and Task oriented Documentation: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/UI-(Figma-prototype),-Video-How-To-and-Task-oriented-Documentation:-Croco,-the-friendly-sketching-app-for-iOS)
 <br>
 
-[Technical and Marketing Localisation: Finnish and English](https://github.com/dtolonen/technical_writing_portfolio/wiki/Technical-and-Marketing-Localisation:-Finnish-and-English)
+[Blog posts, Articles, Technical and Marketing Localisation: Finnish and English](https://github.com/dtolonen/technical_writing_portfolio/wiki/Blog-posts,-Articles,-Technical-and-Marketing-Localisation:-Finnish-and-English)
 <br>
 
 
