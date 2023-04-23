@@ -25,12 +25,14 @@ To view the interactive Figma prototype for Croco, visit [this page](https://www
 
 
 <br>
+
 ## Social Media and Google Paid Ad copy
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_social_media.png)
 
 
 <br>
+
 ## App microcopy: onboarding, user bio, calls to action
 
 ![image](https://github.com/dtolonen/technical_writing_portfolio/blob/main/croco_onboarding_microcopy.png)
