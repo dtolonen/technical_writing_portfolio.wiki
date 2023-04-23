@@ -3,7 +3,7 @@
 
 For blog posts, articles and more, please visit: <a href="https://www.dmitrytolonen.com" target="_blank">www.dmitrytolonen.com/writing.html</a>
 
-<br><br>
+<br>--
 
 ### Technical Translation Samples: 
 
