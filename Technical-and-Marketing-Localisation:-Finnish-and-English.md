@@ -1,3 +1,10 @@
+
+
+
+For blog posts, articles and more, please visit: <a href="https://www.dmitrytolonen.com" target="_blank">www.dmitrytolonen.com/writing.html</a>
+
+***
+
 ### Technical Translation Samples: 
 
 <br>
@@ -32,10 +39,6 @@
 
 
 
-
-***
-
-For more writing and translation work, please visit: <a href="https://www.dmitrytolonen.com" target="_blank">www.dmitrytolonen.com</a>
 
 
 <br>
