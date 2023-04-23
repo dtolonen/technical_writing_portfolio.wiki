@@ -17,42 +17,37 @@ Please select a page from the blue links on the right or from the list below.
 ## Writing Samples
 
 
+1. [Creating a Flotato app for DevDovs (MacOS): English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Creating-a-Flotato-app-for-DevDovs-(MacOS):-English--and-Finnish)
+
+2. [Installing PySceneDetect (Linux, MacOS, Windows)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Installing-PySceneDetect-(Linux,-MacOS,-Windows))
+
+3. [Beginners Guide to Notion](https://github.com/dtolonen/technical_writing_portfolio/wiki/Beginners-guide-to-Notion)
+
+4. [Digital tools for traditional painters training: Krita (macOS guide)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Digital-tools-for-traditional-painters-training:-Krita-(macOS-guide))
+
+5. [Fountain Syntax for Screenwriters](https://github.com/dtolonen/technical_writing_portfolio/wiki/Fountain-Syntax-for-Screenwriters)
 
 
-1. [Infographics examples](https://github.com/dtolonen/technical_writing_portfolio/wiki/Infographics-examples)
+6. [Video and longer form documentation for screenwriting tool: English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Video-and-longer-form-documentation-for-screenwriting-tool:-English-and-Finnish)
 
 
-2. [Technical and Marketing Localisation: Finnish and English](https://github.com/dtolonen/technical_writing_portfolio/wiki/Technical-and-Marketing-Localisation:-Finnish-and-English)
 
-
-3. [UI (Figma prototype), Video How To and Task oriented Documentation: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/UI-(Figma-prototype),-Video-How-To-and-Task-oriented-Documentation:-Croco,-the-friendly-sketching-app-for-iOS)
-
-
-4. [App UX microcopy, social media and website copy: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/App-UX-microcopy,-social-media-and-website-copy:-Croco,-the-friendly-sketching-app-for-iOS)
+7. [Oxygen XML Author DITA Examples](https://github.com/dtolonen/technical_writing_portfolio/wiki/Oxygen-XML-Author-DITA-Examples)
 <br>
 
 
-<br><br>
+8. [Infographics examples](https://github.com/dtolonen/technical_writing_portfolio/wiki/Infographics-examples)
 
 
-
-5. [Creating a Flotato app for DevDovs (MacOS): English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Creating-a-Flotato-app-for-DevDovs-(MacOS):-English--and-Finnish)
-
-6. [Installing PySceneDetect (Linux, MacOS, Windows)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Installing-PySceneDetect-(Linux,-MacOS,-Windows))
-
-7. [Beginners Guide to Notion](https://github.com/dtolonen/technical_writing_portfolio/wiki/Beginners-guide-to-Notion)
-
-8. [Digital tools for traditional painters training: Krita (macOS guide)](https://github.com/dtolonen/technical_writing_portfolio/wiki/Digital-tools-for-traditional-painters-training:-Krita-(macOS-guide))
-
-9. [Fountain Syntax for Screenwriters](https://github.com/dtolonen/technical_writing_portfolio/wiki/Fountain-Syntax-for-Screenwriters)
+9. [Technical and Marketing Localisation: Finnish and English](https://github.com/dtolonen/technical_writing_portfolio/wiki/Technical-and-Marketing-Localisation:-Finnish-and-English)
 
 
-10. [Video and longer form documentation for screenwriting tool: English and Finnish](https://github.com/dtolonen/technical_writing_portfolio/wiki/Video-and-longer-form-documentation-for-screenwriting-tool:-English-and-Finnish)
+10. [UI (Figma prototype), Video How To and Task oriented Documentation: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/UI-(Figma-prototype),-Video-How-To-and-Task-oriented-Documentation:-Croco,-the-friendly-sketching-app-for-iOS)
 
 
+11. [App UX microcopy, social media and website copy: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/App-UX-microcopy,-social-media-and-website-copy:-Croco,-the-friendly-sketching-app-for-iOS)
 
-11. [Oxygen XML Author DITA Examples](https://github.com/dtolonen/technical_writing_portfolio/wiki/Oxygen-XML-Author-DITA-Examples)
-<br>
+
 
 
 
