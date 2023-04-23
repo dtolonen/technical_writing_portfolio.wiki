@@ -16,6 +16,7 @@ Use Croco to collect art reference from websites and social media, using our pri
 
 To view the interactive Figma prototype for Croco, visit [this page](https://www.figma.com/file/s6XZBlOTn6vmTLMOkuyJkd/croco_sketching_app__for_domestika_page?node-id=137%3A20266) (use control-scroll to zoom in)
 <br>
+To see Croco video walkthrough, please [this page](https://github.com/dtolonen/technical_writing_portfolio/wiki/UI-(Figma-prototype),-Video-How-To-and-Task-oriented-Documentation:-Croco,-the-friendly-sketching-app-for-iOS)
 To see Croco app, website and social media copy, please [this page](https://github.com/dtolonen/technical_writing_portfolio/wiki/UI-(Figma-prototype),-Video-How-To-and-Task-oriented-Documentation:-Croco,-the-friendly-sketching-app-for-iOS)
 
 <br><br><br>
