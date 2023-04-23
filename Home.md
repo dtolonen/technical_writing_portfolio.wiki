@@ -33,7 +33,6 @@ Please select a page from the blue links on the right or from the list below.
 
 
 7. [Oxygen XML Author DITA Examples](https://github.com/dtolonen/technical_writing_portfolio/wiki/Oxygen-XML-Author-DITA-Examples)
-<br>
 
 
 8. [Infographics examples](https://github.com/dtolonen/technical_writing_portfolio/wiki/Infographics-examples)
