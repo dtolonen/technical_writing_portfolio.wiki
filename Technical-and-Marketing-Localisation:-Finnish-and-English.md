@@ -1,7 +1,7 @@
 
 
 
-For blog posts, articles and academic writing, please visit <a href="https://dmitrytolonen.com/writing.html" target="_blank">my website</a>
+
 
 <br>
 
