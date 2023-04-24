@@ -32,12 +32,14 @@
 [Technical and Marketing Localisation: Finnish and English](https://github.com/dtolonen/technical_writing_portfolio/wiki/Technical-and-Marketing-Localisation:-Finnish-and-English)
 <br>
 
-[App UX microcopy, social media and website copy: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/App-UX-microcopy,-social-media-and-website-copy:-Croco,-the-friendly-sketching-app-for-iOS)
+[Advertising Copy, Blog Posts and Articles](https://github.com/dtolonen/technical_writing_portfolio/wiki/Advertising-Copy,-Blog-Posts-and-Articles)
 <br>
 
 [UI (Figma prototype), Video How To and Task oriented Documentation: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/UI-(Figma-prototype),-Video-How-To-and-Task-oriented-Documentation:-Croco,-the-friendly-sketching-app-for-iOS)
 <br>
 
+[App UX microcopy, social media and website copy: Croco, the friendly sketching app for iOS](https://github.com/dtolonen/technical_writing_portfolio/wiki/App-UX-microcopy,-social-media-and-website-copy:-Croco,-the-friendly-sketching-app-for-iOS)
+<br>
 
 
 
