@@ -102,7 +102,7 @@ Napauta Gif-kuvaa seurataksesi vaiheita
 
 <br><br>
 
-## Uuden dokumentaation lisääminen ja poistaminen DevDovs-sovelluksessamme
+## Uuden dokumentaation lisääminen ja poistaminen DevDocs-sovelluksessamme
 <br>
 
 ### Lisääminen 
